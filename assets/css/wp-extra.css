@@ -1,0 +1,37 @@
+/* ===== wordpress extras ===== */
+.admin-bar .hdr{top:32px}@media (max-width:782px){.admin-bar .hdr{top:46px}}
+.screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+.prose .aligncenter{margin-left:auto;margin-right:auto;display:block}.prose .alignleft{float:left;margin:6px 22px 12px 0;max-width:50%}.prose .alignright{float:right;margin:6px 0 12px 22px;max-width:50%}
+.prose img{height:auto;max-width:100%}.prose .wp-block-image img,.prose .wp-caption img{margin:0}.prose .wp-caption{max-width:100%}.prose .wp-caption-text,.prose .wp-element-caption{font-size:14px;opacity:.75;margin-top:6px}
+.prose iframe,.prose video{max-width:100%}.prose .wp-block-table{overflow-x:auto}
+.iz-extra{padding-top:0}
+
+/* contact hero form link (review 26 Nov 2026) */
+.phero .sub a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:#22C55E;text-decoration-thickness:2px;text-underline-offset:4px}
+.phero .sub a:hover{color:#86EFAC}
+
+
+/* ===== google reviews (30 Nov 2026) ===== */
+.iz-reviews .sec-head.split{align-items:center}
+.gr-summary{display:flex;align-items:center;gap:16px;justify-self:end;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 22px;box-shadow:var(--sh)}
+.gr-summary .gr-g{width:34px;height:34px;flex:none}
+.gr-score{margin:0;display:flex;align-items:center;gap:10px;font:700 26px/1 var(--f-d);color:var(--ink)}
+.gr-count{margin:6px 0 0;font-size:15px;color:var(--mute)}
+.gr-stars{display:inline-flex;gap:2px;vertical-align:middle}
+.gr-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
+.gr-card{scroll-snap-align:start;margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px;min-height:100%}
+.gr-top{display:flex;align-items:center;gap:12px}
+.gr-top .gr-g{margin-left:auto;width:20px;height:20px;flex:none}
+.gr-av{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.gr-ini{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;font:700 18px/1 var(--f-d)}
+.gr-card figcaption{display:flex;flex-direction:column;gap:3px;font-weight:600;color:var(--ink);font-size:16px;line-height:1.25}
+.gr-card figcaption a{color:inherit;text-decoration:none}
+.gr-card figcaption a:hover{text-decoration:underline}
+.gr-card figcaption span{font-weight:400;font-size:13px;color:var(--mute)}
+.gr-card blockquote{margin:0;flex:1}
+.gr-card blockquote p{margin:0;font-size:15.5px;line-height:1.65;color:var(--text);display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+.gr-more{font-weight:600;font-size:14px;color:var(--blue-d);text-decoration:none}
+.gr-more:hover{text-decoration:underline}
+.gr-btns{justify-content:center;margin-top:30px}
+@media (max-width:1000px){.gr-track{grid-auto-columns:calc((100% - 24px)/2)}.gr-summary{justify-self:start}}
+@media (max-width:640px){.gr-track{grid-auto-columns:86%;gap:16px}.gr-summary{width:100%}.gr-score{font-size:22px}}

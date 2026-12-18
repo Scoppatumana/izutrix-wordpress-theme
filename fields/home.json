@@ -1,0 +1,738 @@
+[
+{
+"key": "hero1",
+"type": "slide",
+"label": "Slideshow photo 1",
+"section": "Hero slideshow",
+"default": {
+"src": "{T}/assets/img/photos/hero-network-1200.webp",
+"srcset": "{T}/assets/img/photos/hero-network-768.webp 768w, {T}/assets/img/photos/hero-network-1200.webp 1200w, {T}/assets/img/photos/hero-network.webp 1280w",
+"pos": "50% 50%"
+},
+"first": "<img alt=\"\" class=\"on\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos/hero-network-768.webp\" srcset=\"{T}/assets/img/photos/hero-network-320.webp 320w, {T}/assets/img/photos/hero-network-400.webp 400w, {T}/assets/img/photos/hero-network-480.webp 480w, {T}/assets/img/photos/hero-network-560.webp 560w, {T}/assets/img/photos/hero-network-640.webp 640w, {T}/assets/img/photos/hero-network-768.webp 768w, {T}/assets/img/photos/hero-network-960.webp 960w, {T}/assets/img/photos/hero-network-1200.webp 1200w, {T}/assets/img/photos/hero-network.webp 1280w\" style=\"object-position:50% 50%\" width=\"768\"/>"
+},
+{
+"key": "hero2",
+"type": "slide",
+"label": "Slideshow photo 2",
+"section": "Hero slideshow",
+"default": {
+"src": "{T}/assets/img/photos/hero-datacenter-1200.webp",
+"srcset": "{T}/assets/img/photos/hero-datacenter-768.webp 768w, {T}/assets/img/photos/hero-datacenter-1200.webp 1200w, {T}/assets/img/photos/hero-datacenter-1440.webp 1440w, {T}/assets/img/photos/hero-datacenter.webp 1920w",
+"pos": "50% 50%"
+}
+},
+{
+"key": "hero3",
+"type": "slide",
+"label": "Slideshow photo 3",
+"section": "Hero slideshow",
+"default": {
+"src": "{T}/assets/img/photos/hero-repair-1200.webp",
+"srcset": "{T}/assets/img/photos/hero-repair-768.webp 768w, {T}/assets/img/photos/hero-repair-1200.webp 1200w, {T}/assets/img/photos/hero-repair-1440.webp 1440w, {T}/assets/img/photos/hero-repair.webp 1920w",
+"pos": "50% 50%"
+}
+},
+{
+"key": "hero4",
+"type": "slide",
+"label": "Slideshow photo 4",
+"section": "Hero slideshow",
+"default": {
+"src": "{T}/assets/img/photos/hero-team-1200.webp",
+"srcset": "{T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w",
+"pos": "50% 40%"
+}
+},
+{
+"key": "f001",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Technology Support and Digital Solutions for Businesses"
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Business IT Support That <em>Works Around Your Business</em>"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support That Works Around Your Business",
+"default": "IzuTrix helps businesses get more from their technology, from on-site IT technicians and network fixes to Google marketing, AI automation and secure equipment recycling. Tell us the problem and we will point you to the right service."
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Button text",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Explore Our Services <span class=\"arr\">→</span>"
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Button text",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Get in Touch"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "List item",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Clear communication"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "List item",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Practical recommendations"
+},
+{
+"key": "f008",
+"type": "text",
+"label": "List item",
+"section": "Business IT Support That Works Around Your Business",
+"default": "Support shaped around your needs"
+},
+{
+"key": "f009",
+"type": "image",
+"label": "Photo: Network cables connected to a business network switch",
+"section": "Getting to Know IzuTrix",
+"default": "<img alt=\"Network cables connected to a business network switch\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 70vw, 430px\" src=\"{T}/assets/img/crops/network-switches-r80-q68-768.webp\" srcset=\"{T}/assets/img/crops/network-switches-r80-q68-320.webp 320w, {T}/assets/img/crops/network-switches-r80-q68-400.webp 400w, {T}/assets/img/crops/network-switches-r80-q68-480.webp 480w, {T}/assets/img/crops/network-switches-r80-q68-560.webp 560w, {T}/assets/img/crops/network-switches-r80-q68-640.webp 640w, {T}/assets/img/crops/network-switches-r80-q68-768.webp 768w, {T}/assets/img/crops/network-switches-r80-q68-960.webp 960w\" width=\"960\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 70vw, 430px",
+"loading": "lazy"
+}
+},
+{
+"key": "f010",
+"type": "image",
+"label": "Photo: A business team reviewing a technology requirement together",
+"section": "Getting to Know IzuTrix",
+"default": "<img alt=\"A business team reviewing a technology requirement together\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 45vw, 270px\" src=\"{T}/assets/img/crops/team-meeting-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/team-meeting-r100-q68-320.webp 320w, {T}/assets/img/crops/team-meeting-r100-q68-400.webp 400w, {T}/assets/img/crops/team-meeting-r100-q68-480.webp 480w, {T}/assets/img/crops/team-meeting-r100-q68-560.webp 560w, {T}/assets/img/crops/team-meeting-r100-q68-640.webp 640w, {T}/assets/img/crops/team-meeting-r100-q68-768.webp 768w, {T}/assets/img/crops/team-meeting-r100-q68-960.webp 960w, {T}/assets/img/crops/team-meeting-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 45vw, 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f011",
+"type": "number",
+"label": "Number (counts up)",
+"section": "Getting to Know IzuTrix",
+"default": "7"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "Short text",
+"section": "Getting to Know IzuTrix",
+"default": "business services from one team"
+},
+{
+"key": "f013",
+"type": "text",
+"label": "Paragraph",
+"section": "Getting to Know IzuTrix",
+"default": "About IzuTrix"
+},
+{
+"key": "f014",
+"type": "text",
+"label": "Section heading",
+"section": "Getting to Know IzuTrix",
+"default": "Getting to Know IzuTrix"
+},
+{
+"key": "f015",
+"type": "text",
+"label": "Paragraph",
+"section": "Getting to Know IzuTrix",
+"default": "At IzuTrix, we believe technology should make running a business easier, not more complicated. That's why we help businesses with the technology, digital services and everyday operational challenges that can affect how their teams work."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Paragraph",
+"section": "Getting to Know IzuTrix",
+"default": "From a technician at your desk to secure disposal of old laptops, we cover the technology your team relies on and explain every option in plain language."
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Button text",
+"section": "Getting to Know IzuTrix",
+"default": "More About IzuTrix <span class=\"arr\">→</span>"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Button text",
+"section": "Getting to Know IzuTrix",
+"default": "Get in Touch"
+},
+{
+"key": "f019",
+"type": "image",
+"label": "Photo: Cabled servers in a business data rack",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<img alt=\"Cabled servers in a business data rack\" decoding=\"async\" height=\"2400\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 530px\" src=\"{T}/assets/img/crops/rack-cables-r80-q68-768.webp\" srcset=\"{T}/assets/img/crops/rack-cables-r80-q68-320.webp 320w, {T}/assets/img/crops/rack-cables-r80-q68-400.webp 400w, {T}/assets/img/crops/rack-cables-r80-q68-480.webp 480w, {T}/assets/img/crops/rack-cables-r80-q68-560.webp 560w, {T}/assets/img/crops/rack-cables-r80-q68-640.webp 640w, {T}/assets/img/crops/rack-cables-r80-q68-768.webp 768w, {T}/assets/img/crops/rack-cables-r80-q68-960.webp 960w, {T}/assets/img/crops/rack-cables-r80-q68-1200.webp 1200w, {T}/assets/img/crops/rack-cables-r80-q68-1440.webp 1440w, {T}/assets/img/crops/rack-cables-r80-q68-1920.webp 1920w\" width=\"1920\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 530px",
+"loading": "lazy"
+}
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Paragraph",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "Who we help"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Section heading",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "Support for Businesses Solving Real Workday Challenges"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Paragraph",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "Pick the situation that sounds like yours."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "List item",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<a href=\"/desktop-support/\"><b>Businesses that need an IT technician on site for weeks or months</b><span>Explore Desktop Support and End User Support</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i></a>"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "List item",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<a href=\"/dispatch-support/\"><b>Businesses with a network or IT fault that needs fixing on site</b><span>Explore Dispatch Support</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i></a>"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "List item",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<a href=\"/digital-marketing/\"><b>Businesses that want customers to find them on Google</b><span>Explore Digital Marketing</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i></a>"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "List item",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<a href=\"/ai-business-automation/\"><b>Teams considering repetitive-work automation</b><span>Explore AI Business Automation</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i></a>"
+},
+{
+"key": "f027",
+"type": "text",
+"label": "List item",
+"section": "Support for Businesses Solving Real Workday Challenges",
+"default": "<a href=\"/project-management/\"><b>Businesses planning an IT project or retiring old computers</b><span>Explore Project Management and System Recycling</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i></a>"
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Our services"
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Section heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Business IT Support for the Technology Your Team Depends On"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Choose the service that matches your need, or describe the issue and we will route it."
+},
+{
+"key": "f031",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"509\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/repair-hands-768.webp\" srcset=\"{T}/assets/img/photos/repair-hands-320.webp 320w, {T}/assets/img/photos/repair-hands-400.webp 400w, {T}/assets/img/photos/repair-hands-480.webp 480w, {T}/assets/img/photos/repair-hands-560.webp 560w, {T}/assets/img/photos/repair-hands-640.webp 640w, {T}/assets/img/photos/repair-hands-768.webp 768w, {T}/assets/img/photos/repair-hands-960.webp 960w, {T}/assets/img/photos/repair-hands-1200.webp 1200w, {T}/assets/img/photos/repair-hands-1440.webp 1440w, {T}/assets/img/photos/repair-hands.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "01 · IT and User Support"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Desktop Support"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "An IT technician at your offices for one week to a year, covering hardware, software and help for your staff."
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "See how Desktop Support works"
+},
+{
+"key": "f036",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"546\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/hero-team-768.webp\" srcset=\"{T}/assets/img/photos/hero-team-320.webp 320w, {T}/assets/img/photos/hero-team-400.webp 400w, {T}/assets/img/photos/hero-team-480.webp 480w, {T}/assets/img/photos/hero-team-560.webp 560w, {T}/assets/img/photos/hero-team-640.webp 640w, {T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-960.webp 960w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "02 · IT and User Support"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "End User Support"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Help for employees stuck on a workplace application or a computer task, so problems are explained clearly and solved faster."
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore End User Support"
+},
+{
+"key": "f041",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"432\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/network-cables-768.webp\" srcset=\"{T}/assets/img/photos/network-cables-320.webp 320w, {T}/assets/img/photos/network-cables-400.webp 400w, {T}/assets/img/photos/network-cables-480.webp 480w, {T}/assets/img/photos/network-cables-560.webp 560w, {T}/assets/img/photos/network-cables-640.webp 640w, {T}/assets/img/photos/network-cables-768.webp 768w, {T}/assets/img/photos/network-cables-960.webp 960w, {T}/assets/img/photos/network-cables-1200.webp 1200w, {T}/assets/img/photos/network-cables-1440.webp 1440w, {T}/assets/img/photos/network-cables.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "03 · IT and User Support"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Dispatch Support"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "A technician on site for a short visit to fix network faults, install routers and switches or set up remote access."
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore Dispatch Support"
+},
+{
+"key": "f046",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"487\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/screens-analyst-768.webp\" srcset=\"{T}/assets/img/photos/screens-analyst-320.webp 320w, {T}/assets/img/photos/screens-analyst-400.webp 400w, {T}/assets/img/photos/screens-analyst-480.webp 480w, {T}/assets/img/photos/screens-analyst-560.webp 560w, {T}/assets/img/photos/screens-analyst-640.webp 640w, {T}/assets/img/photos/screens-analyst-768.webp 768w, {T}/assets/img/photos/screens-analyst-960.webp 960w, {T}/assets/img/photos/screens-analyst-1200.webp 1200w, {T}/assets/img/photos/screens-analyst-1440.webp 1440w, {T}/assets/img/photos/screens-analyst.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "04 · Digital and Workflow Services"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Digital Marketing"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Google Ads, Google Analytics and website visibility to help customers find your business online."
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore Digital Marketing"
+},
+{
+"key": "f051",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/datacenter-racks-768.webp\" srcset=\"{T}/assets/img/photos/datacenter-racks-320.webp 320w, {T}/assets/img/photos/datacenter-racks-400.webp 400w, {T}/assets/img/photos/datacenter-racks-480.webp 480w, {T}/assets/img/photos/datacenter-racks-560.webp 560w, {T}/assets/img/photos/datacenter-racks-640.webp 640w, {T}/assets/img/photos/datacenter-racks-768.webp 768w, {T}/assets/img/photos/datacenter-racks-960.webp 960w, {T}/assets/img/photos/datacenter-racks-1200.webp 1200w, {T}/assets/img/photos/datacenter-racks-1440.webp 1440w, {T}/assets/img/photos/datacenter-racks.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "05 · Digital and Workflow Services"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "AI Business Automation"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Automate repeated work such as retyping data, routine enquiries and weekly reports, with people checking the results."
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore AI Business Automation"
+},
+{
+"key": "f056",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/recyclers-768.webp\" srcset=\"{T}/assets/img/photos/recyclers-320.webp 320w, {T}/assets/img/photos/recyclers-400.webp 400w, {T}/assets/img/photos/recyclers-480.webp 480w, {T}/assets/img/photos/recyclers-560.webp 560w, {T}/assets/img/photos/recyclers-640.webp 640w, {T}/assets/img/photos/recyclers-768.webp 768w, {T}/assets/img/photos/recyclers-960.webp 960w, {T}/assets/img/photos/recyclers-1200.webp 1200w, {T}/assets/img/photos/recyclers-1440.webp 1440w, {T}/assets/img/photos/recyclers.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "06 · IT Projects and Equipment"
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "System Recycling"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Retired laptops wiped, hard drives removed and destroyed, with a certificate of destruction when you need one."
+},
+{
+"key": "f060",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore System Recycling"
+},
+{
+"key": "f061",
+"type": "image",
+"label": "Photo",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<img alt=\"\" decoding=\"async\" height=\"513\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px\" src=\"{T}/assets/img/photos/team-brainstorm-768.webp\" srcset=\"{T}/assets/img/photos/team-brainstorm-320.webp 320w, {T}/assets/img/photos/team-brainstorm-400.webp 400w, {T}/assets/img/photos/team-brainstorm-480.webp 480w, {T}/assets/img/photos/team-brainstorm-560.webp 560w, {T}/assets/img/photos/team-brainstorm-640.webp 640w, {T}/assets/img/photos/team-brainstorm-768.webp 768w, {T}/assets/img/photos/team-brainstorm-960.webp 960w, {T}/assets/img/photos/team-brainstorm-1200.webp 1200w, {T}/assets/img/photos/team-brainstorm-1440.webp 1440w, {T}/assets/img/photos/team-brainstorm.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f062",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "07 · IT Projects and Equipment"
+},
+{
+"key": "f063",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Project Management"
+},
+{
+"key": "f064",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Planning and coordinating IT projects, from network work to device rollouts, so they are delivered on track."
+},
+{
+"key": "f065",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Explore Project Management"
+},
+{
+"key": "f066",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Not sure where to start?"
+},
+{
+"key": "f067",
+"type": "text",
+"label": "Sub-heading",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Describe the issue. We will route it."
+},
+{
+"key": "f068",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "If you are unsure which service fits, tell us what is happening and we will help direct your enquiry to the right team."
+},
+{
+"key": "f069",
+"type": "text",
+"label": "Short text",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "Send My Enquiry"
+},
+{
+"key": "f070",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT Support for the Technology Your Team Depends On",
+"default": "<a class=\"btn btn-line\" href=\"/services/\">Compare all services <span class=\"arr\">→</span></a>"
+},
+{
+"key": "f071",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Why IzuTrix"
+},
+{
+"key": "f072",
+"type": "text",
+"label": "Section heading",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "A Clearer Way to Get the Technology Support You Need"
+},
+{
+"key": "f073",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "No jargon and no guesswork: a simple route from the problem you have to the work that solves it."
+},
+{
+"key": "f074",
+"type": "text",
+"label": "Button text",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "About IzuTrix <span class=\"arr\">→</span>"
+},
+{
+"key": "f075",
+"type": "text",
+"label": "Sub-heading",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Start with the problem."
+},
+{
+"key": "f076",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Explain what is happening, who is affected and what you need to achieve."
+},
+{
+"key": "f077",
+"type": "text",
+"label": "Sub-heading",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Get a practical next step."
+},
+{
+"key": "f078",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "We clarify the request and identify the appropriate service route."
+},
+{
+"key": "f079",
+"type": "text",
+"label": "Sub-heading",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Understand the agreed work."
+},
+{
+"key": "f080",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "The scope, responsibilities and next steps should be clear before work begins."
+},
+{
+"key": "f081",
+"type": "text",
+"label": "Sub-heading",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "Stay informed."
+},
+{
+"key": "f082",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clearer Way to Get the Technology Support You Need",
+"default": "You know who to contact and what information is needed to move the work forward."
+},
+{
+"key": "f083",
+"type": "text",
+"label": "Paragraph",
+"section": "Insights on IT, Marketing and Automation",
+"default": "From the blog"
+},
+{
+"key": "f084",
+"type": "text",
+"label": "Section heading",
+"section": "Insights on IT, Marketing and Automation",
+"default": "Insights on IT, Marketing and Automation"
+},
+{
+"key": "f085",
+"type": "text",
+"label": "Paragraph",
+"section": "Insights on IT, Marketing and Automation",
+"default": "Practical articles on technology, digital marketing and AI automation for businesses. <a class=\"tlink\" href=\"/blog/\">All articles</a>"
+},
+{
+"key": "f086",
+"type": "text",
+"label": "Paragraph",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "Get in touch"
+},
+{
+"key": "f087",
+"type": "text",
+"label": "Section heading",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "Tell Us What Your Business Needs Help With"
+},
+{
+"key": "f088",
+"type": "text",
+"label": "Paragraph",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "Describe the challenge in a few lines and IzuTrix will direct your enquiry to the right service."
+},
+{
+"key": "f089",
+"type": "text",
+"label": "Sub-heading",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "After You Send Your Enquiry"
+},
+{
+"key": "f090",
+"type": "text",
+"label": "Paragraph",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "We review the information you provide and identify the relevant service route. If we need more detail to understand the request, we will ask for it before the work is scoped."
+},
+{
+"key": "f091",
+"type": "text",
+"label": "List item",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f092",
+"type": "text",
+"label": "List item",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f093",
+"type": "text",
+"label": "List item",
+"section": "Tell Us What Your Business Needs Help With",
+"default": "<span>{address}</span>"
+}
+]

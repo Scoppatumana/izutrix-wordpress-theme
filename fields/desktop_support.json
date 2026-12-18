@@ -1,0 +1,526 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "On-Site Desktop Support for Your Business",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos/hero-network-768.webp\" srcset=\"{T}/assets/img/photos/hero-network-320.webp 320w, {T}/assets/img/photos/hero-network-400.webp 400w, {T}/assets/img/photos/hero-network-480.webp 480w, {T}/assets/img/photos/hero-network-560.webp 560w, {T}/assets/img/photos/hero-network-640.webp 640w, {T}/assets/img/photos/hero-network-768.webp 768w, {T}/assets/img/photos/hero-network-960.webp 960w, {T}/assets/img/photos/hero-network-1200.webp 1200w, {T}/assets/img/photos/hero-network.webp 1280w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "On-Site Desktop Support for Your Business",
+"default": "IzuTrix Desktop Support"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "On-Site Desktop Support for Your Business",
+"default": "On-Site Desktop Support for Your Business"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "On-Site Desktop Support for Your Business",
+"default": "With IzuTrix Desktop Support, an IT technician works at your premises as part of your team for as long as you need. Contracts can run for one week, two weeks, a month, six months or a full year, depending on what your business requires."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "On-Site Desktop Support for Your Business",
+"default": "Your technician looks after the computers, software and applications your staff rely on, and helps your people when something stops working."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "On-Site Desktop Support for Your Business",
+"default": "Talk to Us About Desktop Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "On-Site Desktop Support for Your Business",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "When Businesses Bring In Desktop Support",
+"default": "<img alt=\"\" decoding=\"async\" height=\"509\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/repair-hands-768.webp\" srcset=\"{T}/assets/img/photos/repair-hands-320.webp 320w, {T}/assets/img/photos/repair-hands-400.webp 400w, {T}/assets/img/photos/repair-hands-480.webp 480w, {T}/assets/img/photos/repair-hands-560.webp 560w, {T}/assets/img/photos/repair-hands-640.webp 640w, {T}/assets/img/photos/repair-hands-768.webp 768w, {T}/assets/img/photos/repair-hands-960.webp 960w, {T}/assets/img/photos/repair-hands-1200.webp 1200w, {T}/assets/img/photos/repair-hands-1440.webp 1440w, {T}/assets/img/photos/repair-hands.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "When Businesses Bring In Desktop Support",
+"default": "Desktop Support"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "When Businesses Bring In Desktop Support",
+"default": "When Businesses Bring In Desktop Support"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "When Businesses Bring In Desktop Support",
+"default": "Some businesses need extra IT hands for a busy period. Others need cover while a member of their IT team is away. Desktop Support gives you a technician on site, working with your team, for the period you choose."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Bring In Desktop Support",
+"default": "A member of your IT team is on leave, maternity leave or holiday and you need cover."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Bring In Desktop Support",
+"default": "You need on-site IT support for a set period, from one week to a year."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Bring In Desktop Support",
+"default": "Your staff need regular, hands-on help with their computers and applications."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Bring In Desktop Support",
+"default": "Your IT workload has grown and you need an extra person on site."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Button text",
+"section": "When Businesses Bring In Desktop Support",
+"default": "Talk to Us About Desktop Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "What Desktop Support covers",
+"default": "Before you get in touch"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "What Desktop Support covers",
+"default": "What Desktop Support covers"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Paragraph",
+"section": "What Desktop Support covers",
+"default": "Desktop Support is the hands-on, everyday side of IT. Your technician deals with the devices, software and applications your team uses, and helps your staff directly when they get stuck."
+},
+{
+"key": "f020",
+"type": "text",
+"label": "List item",
+"section": "What Desktop Support covers",
+"default": "Computer hardware and devices"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "List item",
+"section": "What Desktop Support covers",
+"default": "Software and applications"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "List item",
+"section": "What Desktop Support covers",
+"default": "Help for your staff"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "List item",
+"section": "What Desktop Support covers",
+"default": "Day-to-day IT tasks on site"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "The process"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Section heading",
+"section": "How Desktop Support works",
+"default": "How Desktop Support works"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Desktop Support works",
+"default": "Tell us what you need."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "Share the type of support, the size of your team and how long you need a technician on site."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Desktop Support works",
+"default": "Agree the contract period."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "Choose the length that suits you, from one week up to a full year."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Desktop Support works",
+"default": "Your technician starts on site."
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "An IzuTrix technician joins your team at your premises and takes on the agreed work."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Desktop Support works",
+"default": "Day-to-day support."
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "Your staff get hands-on help with hardware, software and applications as issues come up."
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Desktop Support works",
+"default": "Hand over at the end."
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Paragraph",
+"section": "How Desktop Support works",
+"default": "When the contract period ends, open items are handed back to your team so nothing is left hanging."
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Choosing the right service"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Section heading",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Desktop Support or Dispatch Support?"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Both services bring an IzuTrix technician to your premises. Desktop Support is a contract: a technician works with your team for weeks or months. Dispatch Support is a short visit, usually a few hours, to fix one specific problem such as a network fault or to install a router or switch."
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Short text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "This page"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Bold text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Desktop Support"
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support or Dispatch Support?",
+"default": "A technician on site for an agreed contract, from one week to a year."
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "You are here"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Short text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Related service"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Bold text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Dispatch Support"
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support or Dispatch Support?",
+"default": "A short on-site visit to fix a specific IT problem."
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Short text",
+"section": "Desktop Support or Dispatch Support?",
+"default": "Go to Dispatch Support"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "Questions"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Section heading",
+"section": "Desktop Support FAQs",
+"default": "Desktop Support FAQs"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "Common questions about Desktop Support. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Text",
+"section": "Desktop Support FAQs",
+"default": "How long can a Desktop Support contract last?"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "It depends on what your business needs. Contracts can run for one week, two weeks, one month, six months or a full year."
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Text",
+"section": "Desktop Support FAQs",
+"default": "Can you cover for a member of our IT team who is on leave?"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "Yes. Businesses often use Desktop Support to cover staff on annual leave, maternity leave or holiday, so their IT keeps running while that person is away."
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Text",
+"section": "Desktop Support FAQs",
+"default": "Is Desktop Support carried out on site?"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "Yes. Your technician works at your premises, alongside your team, for the length of the contract."
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Text",
+"section": "Desktop Support FAQs",
+"default": "What does Desktop Support include?"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "Computer hardware, software and applications, and direct help for your staff with the technology they use every day."
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Text",
+"section": "Desktop Support FAQs",
+"default": "We only need someone for a few hours. Is that Desktop Support?"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "Paragraph",
+"section": "Desktop Support FAQs",
+"default": "For a short visit to fix one problem, such as a network fault or installing a router or switch, choose <a href=\"/dispatch-support/\">Dispatch Support</a> instead."
+},
+{
+"key": "f060",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f061",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f062",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For a short visit to fix one specific problem, see Dispatch Support. For help focused on your staff and the tools they use, see End User Support. For the full range, visit Business IT Services."
+},
+{
+"key": "f063",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>Dispatch Support</b><span class=\"tlink\">Explore Dispatch Support</span>"
+},
+{
+"key": "f064",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>End User Support</b><span class=\"tlink\">Explore End User Support</span>"
+},
+{
+"key": "f065",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f066",
+"type": "text",
+"label": "Paragraph",
+"section": "Need an IT technician on site?",
+"default": "Get in touch"
+},
+{
+"key": "f067",
+"type": "text",
+"label": "Section heading",
+"section": "Need an IT technician on site?",
+"default": "Need an IT technician on site?"
+},
+{
+"key": "f068",
+"type": "text",
+"label": "Paragraph",
+"section": "Need an IT technician on site?",
+"default": "Tell us what support you need and for how long, and we will get back to you."
+},
+{
+"key": "f069",
+"type": "text",
+"label": "Button text",
+"section": "Need an IT technician on site?",
+"default": "Send My Desktop Support Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f070",
+"type": "text",
+"label": "List item",
+"section": "Need an IT technician on site?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f071",
+"type": "text",
+"label": "List item",
+"section": "Need an IT technician on site?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f072",
+"type": "text",
+"label": "List item",
+"section": "Need an IT technician on site?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f073",
+"type": "image",
+"label": "Photo",
+"section": "Need an IT technician on site?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/hero-network-768.webp\" srcset=\"{T}/assets/img/photos/hero-network-320.webp 320w, {T}/assets/img/photos/hero-network-400.webp 400w, {T}/assets/img/photos/hero-network-480.webp 480w, {T}/assets/img/photos/hero-network-560.webp 560w, {T}/assets/img/photos/hero-network-640.webp 640w, {T}/assets/img/photos/hero-network-768.webp 768w, {T}/assets/img/photos/hero-network-960.webp 960w, {T}/assets/img/photos/hero-network-1200.webp 1200w, {T}/assets/img/photos/hero-network.webp 1280w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

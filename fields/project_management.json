@@ -1,0 +1,407 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "IT Project Management for Business Technology Work",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"513\" sizes=\"100vw\" src=\"{T}/assets/img/photos/team-brainstorm-768.webp\" srcset=\"{T}/assets/img/photos/team-brainstorm-320.webp 320w, {T}/assets/img/photos/team-brainstorm-400.webp 400w, {T}/assets/img/photos/team-brainstorm-480.webp 480w, {T}/assets/img/photos/team-brainstorm-560.webp 560w, {T}/assets/img/photos/team-brainstorm-640.webp 640w, {T}/assets/img/photos/team-brainstorm-768.webp 768w, {T}/assets/img/photos/team-brainstorm-960.webp 960w, {T}/assets/img/photos/team-brainstorm-1200.webp 1200w, {T}/assets/img/photos/team-brainstorm-1440.webp 1440w, {T}/assets/img/photos/team-brainstorm.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Project Management for Business Technology Work",
+"default": "IzuTrix Project Management"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "IT Project Management for Business Technology Work",
+"default": "IT Project Management for Business Technology Work"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Project Management for Business Technology Work",
+"default": "IzuTrix Project Management is focused entirely on IT. We plan, organise and coordinate technology projects so the work is delivered properly and everyone involved knows what is happening."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Project Management for Business Technology Work",
+"default": "If the project involves your technology, your network or your devices, we can bring structure to it from start to handover."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "IT Project Management for Business Technology Work",
+"default": "Talk to Us About Project Management <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "IT Project Management for Business Technology Work",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "The Kind of Projects We Manage",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/team-meeting-768.webp\" srcset=\"{T}/assets/img/photos/team-meeting-320.webp 320w, {T}/assets/img/photos/team-meeting-400.webp 400w, {T}/assets/img/photos/team-meeting-480.webp 480w, {T}/assets/img/photos/team-meeting-560.webp 560w, {T}/assets/img/photos/team-meeting-640.webp 640w, {T}/assets/img/photos/team-meeting-768.webp 768w, {T}/assets/img/photos/team-meeting-960.webp 960w, {T}/assets/img/photos/team-meeting-1200.webp 1200w, {T}/assets/img/photos/team-meeting-1440.webp 1440w, {T}/assets/img/photos/team-meeting.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "The Kind of Projects We Manage",
+"default": "Project Management"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "The Kind of Projects We Manage",
+"default": "The Kind of Projects We Manage"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "The Kind of Projects We Manage",
+"default": "Every project we take on is IT-related, from changes to your network to projects that touch your systems and devices across the business."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "The Kind of Projects We Manage",
+"default": "Network work, such as installing and commissioning routers and switches."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "The Kind of Projects We Manage",
+"default": "Rolling out or replacing computers across your business."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "The Kind of Projects We Manage",
+"default": "Phasing out old equipment, including secure hard drive destruction."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "The Kind of Projects We Manage",
+"default": "Other technology changes that need planning and coordination."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Button text",
+"section": "The Kind of Projects We Manage",
+"default": "Talk to Us About Project Management <span class=\"arr\">→</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "The process"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "How we manage your IT project",
+"default": "How we manage your IT project"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we manage your IT project",
+"default": "Define the outcome."
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "Agree what the project must achieve and what is out of scope."
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we manage your IT project",
+"default": "Map the work."
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "Identify key tasks, owners, dependencies and decisions."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we manage your IT project",
+"default": "Coordinate delivery."
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "Keep responsibilities and progress visible to everyone involved."
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we manage your IT project",
+"default": "Manage changes and risks."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "Raise issues early and agree how changes affect scope and timing."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we manage your IT project",
+"default": "Close and hand over."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Paragraph",
+"section": "How we manage your IT project",
+"default": "Confirm what has been delivered, any outstanding actions and who owns what after completion."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "What our project management includes",
+"default": "Project Management"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Section heading",
+"section": "What our project management includes",
+"default": "What our project management includes"
+},
+{
+"key": "f031",
+"type": "text",
+"label": "List item",
+"section": "What our project management includes",
+"default": "Defining scope, objectives and deliverables."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "List item",
+"section": "What our project management includes",
+"default": "Building a schedule and identifying dependencies."
+},
+{
+"key": "f033",
+"type": "text",
+"label": "List item",
+"section": "What our project management includes",
+"default": "Coordinating the people and teams involved."
+},
+{
+"key": "f034",
+"type": "text",
+"label": "List item",
+"section": "What our project management includes",
+"default": "Tracking actions, risks, decisions and changes."
+},
+{
+"key": "f035",
+"type": "text",
+"label": "List item",
+"section": "What our project management includes",
+"default": "Progress updates and handover at the end."
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Paragraph",
+"section": "Project Management FAQs",
+"default": "Questions"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Section heading",
+"section": "Project Management FAQs",
+"default": "Project Management FAQs"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "Project Management FAQs",
+"default": "Common questions about Project Management. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Text",
+"section": "Project Management FAQs",
+"default": "Do you manage non-IT projects?"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "Project Management FAQs",
+"default": "No. Our project management is IT-focused. We manage projects that involve technology, not construction or other non-IT work."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Text",
+"section": "Project Management FAQs",
+"default": "What does IT project management include?"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Paragraph",
+"section": "Project Management FAQs",
+"default": "Defining the scope and goals, planning the schedule, coordinating the people involved, tracking risks and changes, and keeping you updated until the work is handed over."
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For a single on-site IT job, see Dispatch Support. For retiring old equipment securely, see System Recycling. Browse the full Business IT Services hub."
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>Dispatch Support</b><span class=\"tlink\">Explore Dispatch Support</span>"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT Projects and Equipment</span><b>System Recycling</b><span class=\"tlink\">Explore System Recycling</span>"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Planning an IT project?",
+"default": "Get in touch"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Section heading",
+"section": "Planning an IT project?",
+"default": "Planning an IT project?"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Paragraph",
+"section": "Planning an IT project?",
+"default": "Describe the project, what it must achieve and where you need support."
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Button text",
+"section": "Planning an IT project?",
+"default": "Send My Project Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "List item",
+"section": "Planning an IT project?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "List item",
+"section": "Planning an IT project?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "List item",
+"section": "Planning an IT project?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f056",
+"type": "image",
+"label": "Photo",
+"section": "Planning an IT project?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"513\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/team-brainstorm-768.webp\" srcset=\"{T}/assets/img/photos/team-brainstorm-320.webp 320w, {T}/assets/img/photos/team-brainstorm-400.webp 400w, {T}/assets/img/photos/team-brainstorm-480.webp 480w, {T}/assets/img/photos/team-brainstorm-560.webp 560w, {T}/assets/img/photos/team-brainstorm-640.webp 640w, {T}/assets/img/photos/team-brainstorm-768.webp 768w, {T}/assets/img/photos/team-brainstorm-960.webp 960w, {T}/assets/img/photos/team-brainstorm-1200.webp 1200w, {T}/assets/img/photos/team-brainstorm-1440.webp 1440w, {T}/assets/img/photos/team-brainstorm.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

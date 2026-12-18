@@ -1,0 +1,520 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "Getting to Know IzuTrix",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"546\" sizes=\"100vw\" src=\"{T}/assets/img/photos/hero-team-768.webp\" srcset=\"{T}/assets/img/photos/hero-team-320.webp 320w, {T}/assets/img/photos/hero-team-400.webp 400w, {T}/assets/img/photos/hero-team-480.webp 480w, {T}/assets/img/photos/hero-team-560.webp 560w, {T}/assets/img/photos/hero-team-640.webp 640w, {T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-960.webp 960w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w\" style=\"object-position:50% 40%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 40%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Getting to Know IzuTrix",
+"default": "About IzuTrix"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Getting to Know IzuTrix",
+"default": "Getting to Know IzuTrix"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "Getting to Know IzuTrix",
+"default": "At IzuTrix, we believe technology should make running a business easier, not more complicated. That's why we help businesses with the technology, digital services and everyday operational challenges that can affect how their teams work."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Button text",
+"section": "Getting to Know IzuTrix",
+"default": "Explore Our Services <span class=\"arr\">→</span>"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "Getting to Know IzuTrix",
+"default": "Get in Touch"
+},
+{
+"key": "f007",
+"type": "image",
+"label": "Photo: Server racks in a business data centre",
+"section": "IzuTrix at a Glance",
+"default": "<img alt=\"Server racks in a business data centre\" decoding=\"async\" height=\"1129\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 480px\" src=\"{T}/assets/img/crops/datacenter-racks-r85-q68-768.webp\" srcset=\"{T}/assets/img/crops/datacenter-racks-r85-q68-320.webp 320w, {T}/assets/img/crops/datacenter-racks-r85-q68-400.webp 400w, {T}/assets/img/crops/datacenter-racks-r85-q68-480.webp 480w, {T}/assets/img/crops/datacenter-racks-r85-q68-560.webp 560w, {T}/assets/img/crops/datacenter-racks-r85-q68-640.webp 640w, {T}/assets/img/crops/datacenter-racks-r85-q68-768.webp 768w, {T}/assets/img/crops/datacenter-racks-r85-q68-960.webp 960w\" width=\"960\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 480px",
+"loading": "lazy"
+}
+},
+{
+"key": "f008",
+"type": "text",
+"label": "Paragraph",
+"section": "IzuTrix at a Glance",
+"default": "Our mission"
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "IzuTrix at a Glance",
+"default": "To make technology easier for businesses to run, so their people can focus on their work."
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Paragraph",
+"section": "IzuTrix at a Glance",
+"default": "The company"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Section heading",
+"section": "IzuTrix at a Glance",
+"default": "IzuTrix at a Glance"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "Paragraph",
+"section": "IzuTrix at a Glance",
+"default": "IzuTrix is a business technology company based in Cesson-Sévigné, near Rennes in France. We put skilled technicians and digital specialists to work on the technology businesses depend on every day."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>Where we are</b><span>{address}</span>"
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>What we do</b><span>Seven services in three groups: IT and user support, digital and workflow services, IT projects and equipment</span>"
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>On-site technicians</b><span>Placements from one week to one year, or a short visit of about two to three hours to fix a specific problem</span>"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>Secure recycling</b><span>Hard drives removed and destroyed, with a certificate listing every serial number when you need proof</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>Digital marketing</b><span>Google Ads, Google Analytics and search visibility for your website</span>"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "List item",
+"section": "IzuTrix at a Glance",
+"default": "<b>IT-only projects</b><span>Network upgrades, device rollouts and equipment retirement, planned and coordinated to handover</span>"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Button text",
+"section": "IzuTrix at a Glance",
+"default": "Follow IzuTrix on LinkedIn <span class=\"arr\">→</span>"
+},
+{
+"key": "f020",
+"type": "image",
+"label": "Photo: Network cables connected to a business network switch",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<img alt=\"Network cables connected to a business network switch\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 70vw, 430px\" src=\"{T}/assets/img/crops/network-switches-r80-q68-768.webp\" srcset=\"{T}/assets/img/crops/network-switches-r80-q68-320.webp 320w, {T}/assets/img/crops/network-switches-r80-q68-400.webp 400w, {T}/assets/img/crops/network-switches-r80-q68-480.webp 480w, {T}/assets/img/crops/network-switches-r80-q68-560.webp 560w, {T}/assets/img/crops/network-switches-r80-q68-640.webp 640w, {T}/assets/img/crops/network-switches-r80-q68-768.webp 768w, {T}/assets/img/crops/network-switches-r80-q68-960.webp 960w\" width=\"960\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 70vw, 430px",
+"loading": "lazy"
+}
+},
+{
+"key": "f021",
+"type": "image",
+"label": "Photo: Cabled servers in a business data rack",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<img alt=\"Cabled servers in a business data rack\" decoding=\"async\" height=\"1920\" loading=\"lazy\" sizes=\"(max-width: 900px) 45vw, 270px\" src=\"{T}/assets/img/crops/rack-cables-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/rack-cables-r100-q68-320.webp 320w, {T}/assets/img/crops/rack-cables-r100-q68-400.webp 400w, {T}/assets/img/crops/rack-cables-r100-q68-480.webp 480w, {T}/assets/img/crops/rack-cables-r100-q68-560.webp 560w, {T}/assets/img/crops/rack-cables-r100-q68-640.webp 640w, {T}/assets/img/crops/rack-cables-r100-q68-768.webp 768w, {T}/assets/img/crops/rack-cables-r100-q68-960.webp 960w, {T}/assets/img/crops/rack-cables-r100-q68-1200.webp 1200w, {T}/assets/img/crops/rack-cables-r100-q68-1440.webp 1440w, {T}/assets/img/crops/rack-cables-r100-q68-1920.webp 1920w\" width=\"1920\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 45vw, 270px",
+"loading": "lazy"
+}
+},
+{
+"key": "f022",
+"type": "number",
+"label": "Number (counts up)",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "7"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Short text",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "business services from one team"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "Who we are"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Section heading",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "Technology, Digital Services and Everyday Operations"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Paragraph",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "Our services cover everything from desktop and end-user support to digital marketing, AI automation and project management."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "Whatever the requirement, we take the time to understand what the business needs and help find an appropriate way forward."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Sub-heading",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "IT and User Support"
+},
+{
+"key": "f029",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/desktop-support/\">Desktop Support</a>"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/end-user-support/\">End User Support</a>"
+},
+{
+"key": "f031",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/dispatch-support/\">Dispatch Support</a>"
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Sub-heading",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "Digital and Workflow Services"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/digital-marketing/\">Digital Marketing</a>"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/ai-business-automation/\">AI Business Automation</a>"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Sub-heading",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "IT Projects and Equipment"
+},
+{
+"key": "f036",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/system-recycling/\">System Recycling</a>"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "List item",
+"section": "Technology, Digital Services and Everyday Operations",
+"default": "<a href=\"/project-management/\">Project Management</a>"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "How we work"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Section heading",
+"section": "About IzuTrix: How We Work",
+"default": "About IzuTrix: How We Work"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "Five steps that keep every request focused, scoped and clear from the first conversation to the final update."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Button text",
+"section": "About IzuTrix: How We Work",
+"default": "Start a Conversation <span class=\"arr\">→</span>"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "About IzuTrix: How We Work",
+"default": "01"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Sub-heading",
+"section": "About IzuTrix: How We Work",
+"default": "Understand the need"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "We start with your goal, the issue affecting your team and the context around it. This helps keep the conversation focused on the work that matters to your business."
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Short text",
+"section": "About IzuTrix: How We Work",
+"default": "02"
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Sub-heading",
+"section": "About IzuTrix: How We Work",
+"default": "Clarify the scope"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "We identify the service involved, the people or systems affected and the information needed to plan the work. If a request sits outside the approved service scope, we say so clearly."
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Short text",
+"section": "About IzuTrix: How We Work",
+"default": "03"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Sub-heading",
+"section": "About IzuTrix: How We Work",
+"default": "Agree the next steps"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "Before work begins, you should understand the planned activity, responsibilities, dependencies and how updates will be shared."
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Short text",
+"section": "About IzuTrix: How We Work",
+"default": "04"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Sub-heading",
+"section": "About IzuTrix: How We Work",
+"default": "Complete the agreed work"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "The relevant service is delivered against the agreed scope. Any change in requirements should be raised and agreed before it changes the work."
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Short text",
+"section": "About IzuTrix: How We Work",
+"default": "05"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Sub-heading",
+"section": "About IzuTrix: How We Work",
+"default": "Close the loop"
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Paragraph",
+"section": "About IzuTrix: How We Work",
+"default": "We confirm what has been completed and identify any agreed follow-up so your team knows where things stand."
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Paragraph",
+"section": "Clear Communication at Every Step",
+"default": "What you can expect"
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Section heading",
+"section": "Clear Communication at Every Step",
+"default": "Clear Communication at Every Step"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "Paragraph",
+"section": "Clear Communication at Every Step",
+"default": "You should not have to guess what a service includes or what information to provide. IzuTrix aims to explain the options in plain language, keep the agreed scope visible and make the next action clear. If your need involves more than one service, we can help identify the right starting point."
+},
+{
+"key": "f060",
+"type": "text",
+"label": "List item",
+"section": "Clear Communication at Every Step",
+"default": "Plain-language options"
+},
+{
+"key": "f061",
+"type": "text",
+"label": "List item",
+"section": "Clear Communication at Every Step",
+"default": "Visible, agreed scope"
+},
+{
+"key": "f062",
+"type": "text",
+"label": "List item",
+"section": "Clear Communication at Every Step",
+"default": "A clear next action"
+},
+{
+"key": "f063",
+"type": "text",
+"label": "List item",
+"section": "Clear Communication at Every Step",
+"default": "One starting point for several services"
+},
+{
+"key": "f064",
+"type": "text",
+"label": "Paragraph",
+"section": "Start a Conversation With IzuTrix",
+"default": "Get in touch"
+},
+{
+"key": "f065",
+"type": "text",
+"label": "Section heading",
+"section": "Start a Conversation With IzuTrix",
+"default": "Start a Conversation With IzuTrix"
+},
+{
+"key": "f066",
+"type": "text",
+"label": "Paragraph",
+"section": "Start a Conversation With IzuTrix",
+"default": "Tell us what your organisation is trying to solve. We will help you identify the relevant service and the information needed to move forward."
+},
+{
+"key": "f067",
+"type": "text",
+"label": "Button text",
+"section": "Start a Conversation With IzuTrix",
+"default": "Get in Touch <span class=\"arr\">→</span>"
+},
+{
+"key": "f068",
+"type": "text",
+"label": "List item",
+"section": "Start a Conversation With IzuTrix",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f069",
+"type": "text",
+"label": "List item",
+"section": "Start a Conversation With IzuTrix",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f070",
+"type": "text",
+"label": "List item",
+"section": "Start a Conversation With IzuTrix",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f071",
+"type": "image",
+"label": "Photo",
+"section": "Start a Conversation With IzuTrix",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/team-meeting-768.webp\" srcset=\"{T}/assets/img/photos/team-meeting-320.webp 320w, {T}/assets/img/photos/team-meeting-400.webp 400w, {T}/assets/img/photos/team-meeting-480.webp 480w, {T}/assets/img/photos/team-meeting-560.webp 560w, {T}/assets/img/photos/team-meeting-640.webp 640w, {T}/assets/img/photos/team-meeting-768.webp 768w, {T}/assets/img/photos/team-meeting-960.webp 960w, {T}/assets/img/photos/team-meeting-1200.webp 1200w, {T}/assets/img/photos/team-meeting-1440.webp 1440w, {T}/assets/img/photos/team-meeting.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

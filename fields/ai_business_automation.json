@@ -1,0 +1,421 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos/datacenter-racks-768.webp\" srcset=\"{T}/assets/img/photos/datacenter-racks-320.webp 320w, {T}/assets/img/photos/datacenter-racks-400.webp 400w, {T}/assets/img/photos/datacenter-racks-480.webp 480w, {T}/assets/img/photos/datacenter-racks-560.webp 560w, {T}/assets/img/photos/datacenter-racks-640.webp 640w, {T}/assets/img/photos/datacenter-racks-768.webp 768w, {T}/assets/img/photos/datacenter-racks-960.webp 960w, {T}/assets/img/photos/datacenter-racks-1200.webp 1200w, {T}/assets/img/photos/datacenter-racks-1440.webp 1440w, {T}/assets/img/photos/datacenter-racks.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "IzuTrix AI Business Automation"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "AI Business Automation Services for Practical Workflows"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "AI business automation services use software and, where appropriate, artificial intelligence to assist with repetitive steps in a business process. IzuTrix's service helps organisations explore whether a workflow is a suitable candidate, what human review it needs and how an automation approach could fit the current way of working."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Button text",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "Talk to Us About AI Automation <span class=\"arr\">→</span>"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "AI Business Automation Services for Practical Workflows",
+"default": "All Services"
+},
+{
+"key": "f007",
+"type": "image",
+"label": "Photo",
+"section": "How AI Business Automation Services Start",
+"default": "<img alt=\"\" decoding=\"async\" height=\"510\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/rack-technician-768.webp\" srcset=\"{T}/assets/img/photos/rack-technician-320.webp 320w, {T}/assets/img/photos/rack-technician-400.webp 400w, {T}/assets/img/photos/rack-technician-480.webp 480w, {T}/assets/img/photos/rack-technician-560.webp 560w, {T}/assets/img/photos/rack-technician-640.webp 640w, {T}/assets/img/photos/rack-technician-768.webp 768w, {T}/assets/img/photos/rack-technician-960.webp 960w, {T}/assets/img/photos/rack-technician-1200.webp 1200w, {T}/assets/img/photos/rack-technician-1440.webp 1440w, {T}/assets/img/photos/rack-technician.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f008",
+"type": "text",
+"label": "Paragraph",
+"section": "How AI Business Automation Services Start",
+"default": "AI Business Automation"
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Section heading",
+"section": "How AI Business Automation Services Start",
+"default": "How AI Business Automation Services Start"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Paragraph",
+"section": "How AI Business Automation Services Start",
+"default": "A useful automation project begins with the work itself. Identify the repeated task, the information it uses, the decisions that need human judgement and the outcome the business wants. Automation is not a good fit for every process, and a tool should not be chosen before the need is understood."
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Button text",
+"section": "How AI Business Automation Services Start",
+"default": "Talk to Us About AI Automation <span class=\"arr\">→</span>"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "Paragraph",
+"section": "Where businesses may explore automation",
+"default": "Before you get in touch"
+},
+{
+"key": "f013",
+"type": "text",
+"label": "Section heading",
+"section": "Where businesses may explore automation",
+"default": "Where businesses may explore automation"
+},
+{
+"key": "f014",
+"type": "text",
+"label": "Paragraph",
+"section": "Where businesses may explore automation",
+"default": "Depending on the service scope, businesses may review tasks such as handling routine enquiries, moving information between systems, preparing recurring reports or organising content workflows. These are examples of possible use cases, not a promise that every task can or should be automated."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "Where businesses may explore automation",
+"default": "Handling routine enquiries"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "List item",
+"section": "Where businesses may explore automation",
+"default": "Moving information between systems"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "List item",
+"section": "Where businesses may explore automation",
+"default": "Preparing recurring reports"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "List item",
+"section": "Where businesses may explore automation",
+"default": "Organising content workflows"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "The process"
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Section heading",
+"section": "A measured automation process",
+"default": "A measured automation process"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Sub-heading",
+"section": "A measured automation process",
+"default": "Choose a workflow."
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "Describe the repeated task and the business reason for reviewing it."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Sub-heading",
+"section": "A measured automation process",
+"default": "Map the current steps."
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "Identify inputs, decisions, exceptions, systems and people involved."
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Sub-heading",
+"section": "A measured automation process",
+"default": "Assess suitability and risk."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "Consider data sensitivity, error impact, human review and the cost of maintaining the workflow."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Sub-heading",
+"section": "A measured automation process",
+"default": "Agree the design and boundaries."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "Confirm what is automated, what remains human-led and how exceptions are handled."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Sub-heading",
+"section": "A measured automation process",
+"default": "Test and review."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Paragraph",
+"section": "A measured automation process",
+"default": "Validate the workflow with approved examples before wider use, then review whether it is working as intended."
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Paragraph",
+"section": "Keep people and data in the loop",
+"default": "Responsible automation"
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Section heading",
+"section": "Keep people and data in the loop",
+"default": "Keep people and data in the loop"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Paragraph",
+"section": "Keep people and data in the loop",
+"default": "AI-generated or automatically processed output should be checked where mistakes could affect customers, finances, compliance or business operations. Before an automation is used, decide what data it may access, who can review results, how errors are reported and who is responsible for ongoing changes."
+},
+{
+"key": "f034",
+"type": "text",
+"label": "List item",
+"section": "Keep people and data in the loop",
+"default": "What data the automation may access"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "List item",
+"section": "Keep people and data in the loop",
+"default": "Who reviews the results"
+},
+{
+"key": "f036",
+"type": "text",
+"label": "List item",
+"section": "Keep people and data in the loop",
+"default": "How errors are reported"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "List item",
+"section": "Keep people and data in the loop",
+"default": "Who is responsible for ongoing changes"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation FAQs",
+"default": "Questions"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Section heading",
+"section": "AI Business Automation FAQs",
+"default": "AI Business Automation FAQs"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation FAQs",
+"default": "Common questions about AI Business Automation. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Text",
+"section": "AI Business Automation FAQs",
+"default": "Does AI automation mean replacing staff?"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation FAQs",
+"default": "Not necessarily. Automation is best assessed against a specific task and its risks. The goal should be to support a suitable workflow, with human involvement retained where judgement or accountability is required."
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Text",
+"section": "AI Business Automation FAQs",
+"default": "How do we choose what to automate?"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Paragraph",
+"section": "AI Business Automation FAQs",
+"default": "Start with a repeated task, how often it occurs, the information it uses, the exceptions it creates and the effect of an error. IzuTrix can assess suitability within its service scope."
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For marketing-campaign workflows, see Digital Marketing. For a wider technology initiative, see Project Management. For all available options, visit Business IT Services."
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">Digital and Workflow Services</span><b>Digital Marketing</b><span class=\"tlink\">Explore Digital Marketing</span>"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT Projects and Equipment</span><b>Project Management</b><span class=\"tlink\">Explore Project Management</span>"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Paragraph",
+"section": "Start with one workflow your team repeats.",
+"default": "Get in touch"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Section heading",
+"section": "Start with one workflow your team repeats.",
+"default": "Start with one workflow your team repeats."
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "Start with one workflow your team repeats.",
+"default": "Describe the task, how often it happens and what you want to improve."
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Button text",
+"section": "Start with one workflow your team repeats.",
+"default": "Send My Automation Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "List item",
+"section": "Start with one workflow your team repeats.",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f056",
+"type": "text",
+"label": "List item",
+"section": "Start with one workflow your team repeats.",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "List item",
+"section": "Start with one workflow your team repeats.",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f058",
+"type": "image",
+"label": "Photo",
+"section": "Start with one workflow your team repeats.",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/datacenter-racks-768.webp\" srcset=\"{T}/assets/img/photos/datacenter-racks-320.webp 320w, {T}/assets/img/photos/datacenter-racks-400.webp 400w, {T}/assets/img/photos/datacenter-racks-480.webp 480w, {T}/assets/img/photos/datacenter-racks-560.webp 560w, {T}/assets/img/photos/datacenter-racks-640.webp 640w, {T}/assets/img/photos/datacenter-racks-768.webp 768w, {T}/assets/img/photos/datacenter-racks-960.webp 960w, {T}/assets/img/photos/datacenter-racks-1200.webp 1200w, {T}/assets/img/photos/datacenter-racks-1440.webp 1440w, {T}/assets/img/photos/datacenter-racks.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

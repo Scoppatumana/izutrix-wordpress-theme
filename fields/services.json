@@ -1,0 +1,1194 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos/hero-datacenter-768.webp\" srcset=\"{T}/assets/img/photos/hero-datacenter-320.webp 320w, {T}/assets/img/photos/hero-datacenter-400.webp 400w, {T}/assets/img/photos/hero-datacenter-480.webp 480w, {T}/assets/img/photos/hero-datacenter-560.webp 560w, {T}/assets/img/photos/hero-datacenter-640.webp 640w, {T}/assets/img/photos/hero-datacenter-768.webp 768w, {T}/assets/img/photos/hero-datacenter-960.webp 960w, {T}/assets/img/photos/hero-datacenter-1200.webp 1200w, {T}/assets/img/photos/hero-datacenter-1440.webp 1440w, {T}/assets/img/photos/hero-datacenter.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "Our Services"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "Business IT and Digital Services to Help Your Business Run Better"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "Every business has different needs, and finding the right support can make a real difference. At IzuTrix, we offer services that help businesses manage their technology, improve their digital presence and make everyday operations easier."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "From IT support and digital marketing to AI automation and project management, take a look at what we offer and find the service that best fits your business."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "See All Services <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "Business IT and Digital Services to Help Your Business Run Better",
+"default": "Talk to Us About Your Needs"
+},
+{
+"key": "f008",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "What we offer"
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Section heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore IzuTrix Business IT and Digital Services"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Seven services in three groups. Each one has its own page with the details, the process and common questions."
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "01"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "IT and User Support"
+},
+{
+"key": "f013",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "3 services"
+},
+{
+"key": "f014",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"509\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/repair-hands-768.webp\" srcset=\"{T}/assets/img/photos/repair-hands-320.webp 320w, {T}/assets/img/photos/repair-hands-400.webp 400w, {T}/assets/img/photos/repair-hands-480.webp 480w, {T}/assets/img/photos/repair-hands-560.webp 560w, {T}/assets/img/photos/repair-hands-640.webp 640w, {T}/assets/img/photos/repair-hands-768.webp 768w, {T}/assets/img/photos/repair-hands-960.webp 960w, {T}/assets/img/photos/repair-hands-1200.webp 1200w, {T}/assets/img/photos/repair-hands-1440.webp 1440w, {T}/assets/img/photos/repair-hands.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f015",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "01"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Desktop Support"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Need an IT technician at your premises for a few weeks or a whole year? Desktop Support places an IzuTrix technician with your team to handle hardware, software and day-to-day help for your staff, including cover for IT staff on leave."
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore Desktop Support"
+},
+{
+"key": "f019",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"546\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/hero-team-768.webp\" srcset=\"{T}/assets/img/photos/hero-team-320.webp 320w, {T}/assets/img/photos/hero-team-400.webp 400w, {T}/assets/img/photos/hero-team-480.webp 480w, {T}/assets/img/photos/hero-team-560.webp 560w, {T}/assets/img/photos/hero-team-640.webp 640w, {T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-960.webp 960w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "02"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "End User Support"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "When an employee is stuck on a workplace application or cannot finish a task on their computer, End User Support gives them a clear place to get help, so the problem is described properly and solved faster."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore End User Support"
+},
+{
+"key": "f024",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"432\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/network-cables-768.webp\" srcset=\"{T}/assets/img/photos/network-cables-320.webp 320w, {T}/assets/img/photos/network-cables-400.webp 400w, {T}/assets/img/photos/network-cables-480.webp 480w, {T}/assets/img/photos/network-cables-560.webp 560w, {T}/assets/img/photos/network-cables-640.webp 640w, {T}/assets/img/photos/network-cables-768.webp 768w, {T}/assets/img/photos/network-cables-960.webp 960w, {T}/assets/img/photos/network-cables-1200.webp 1200w, {T}/assets/img/photos/network-cables-1440.webp 1440w, {T}/assets/img/photos/network-cables.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "03"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Dispatch Support"
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "When a network fault, a new router or switch, or remote access needs someone on site, Dispatch Support sends an IzuTrix technician for a short, focused visit to get it working."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore Dispatch Support"
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "02"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Digital and Workflow Services"
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "2 services"
+},
+{
+"key": "f032",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"487\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/screens-analyst-768.webp\" srcset=\"{T}/assets/img/photos/screens-analyst-320.webp 320w, {T}/assets/img/photos/screens-analyst-400.webp 400w, {T}/assets/img/photos/screens-analyst-480.webp 480w, {T}/assets/img/photos/screens-analyst-560.webp 560w, {T}/assets/img/photos/screens-analyst-640.webp 640w, {T}/assets/img/photos/screens-analyst-768.webp 768w, {T}/assets/img/photos/screens-analyst-960.webp 960w, {T}/assets/img/photos/screens-analyst-1200.webp 1200w, {T}/assets/img/photos/screens-analyst-1440.webp 1440w, {T}/assets/img/photos/screens-analyst.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "04"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Digital Marketing"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Getting noticed online takes more than having a website. We help businesses get found on Google with Google Ads, Google Analytics and work that makes your website visible in search."
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore Digital Marketing"
+},
+{
+"key": "f037",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/datacenter-racks-768.webp\" srcset=\"{T}/assets/img/photos/datacenter-racks-320.webp 320w, {T}/assets/img/photos/datacenter-racks-400.webp 400w, {T}/assets/img/photos/datacenter-racks-480.webp 480w, {T}/assets/img/photos/datacenter-racks-560.webp 560w, {T}/assets/img/photos/datacenter-racks-640.webp 640w, {T}/assets/img/photos/datacenter-racks-768.webp 768w, {T}/assets/img/photos/datacenter-racks-960.webp 960w, {T}/assets/img/photos/datacenter-racks-1200.webp 1200w, {T}/assets/img/photos/datacenter-racks-1440.webp 1440w, {T}/assets/img/photos/datacenter-racks.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "05"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "AI Business Automation"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Retyping data between systems, answering the same enquiries, building the same weekly report: AI Business Automation finds the repetitive tasks worth automating and keeps people checking the results."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore AI Business Automation"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "03"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "IT Projects and Equipment"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "2 services"
+},
+{
+"key": "f045",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/recyclers-768.webp\" srcset=\"{T}/assets/img/photos/recyclers-320.webp 320w, {T}/assets/img/photos/recyclers-400.webp 400w, {T}/assets/img/photos/recyclers-480.webp 480w, {T}/assets/img/photos/recyclers-560.webp 560w, {T}/assets/img/photos/recyclers-640.webp 640w, {T}/assets/img/photos/recyclers-768.webp 768w, {T}/assets/img/photos/recyclers-960.webp 960w, {T}/assets/img/photos/recyclers-1200.webp 1200w, {T}/assets/img/photos/recyclers-1440.webp 1440w, {T}/assets/img/photos/recyclers.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "06"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "System Recycling"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "When old laptops and computers are phased out, the data on them has to go too. We wipe the systems, remove the hard drives and have them destroyed, with a certificate of destruction listing each serial number when you need one."
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore System Recycling"
+},
+{
+"key": "f050",
+"type": "image",
+"label": "Photo",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "<img alt=\"\" decoding=\"async\" height=\"513\" loading=\"lazy\" sizes=\"(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px\" src=\"{T}/assets/img/photos/team-brainstorm-768.webp\" srcset=\"{T}/assets/img/photos/team-brainstorm-320.webp 320w, {T}/assets/img/photos/team-brainstorm-400.webp 400w, {T}/assets/img/photos/team-brainstorm-480.webp 480w, {T}/assets/img/photos/team-brainstorm-560.webp 560w, {T}/assets/img/photos/team-brainstorm-640.webp 640w, {T}/assets/img/photos/team-brainstorm-768.webp 768w, {T}/assets/img/photos/team-brainstorm-960.webp 960w, {T}/assets/img/photos/team-brainstorm-1200.webp 1200w, {T}/assets/img/photos/team-brainstorm-1440.webp 1440w, {T}/assets/img/photos/team-brainstorm.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 640px) calc(100vw - 40px), (max-width: 1100px) calc(50vw - 36px), 400px",
+"loading": "lazy"
+}
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "07"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Sub-heading",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Project Management"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "IT projects need planning, organisation and people who understand the technology. We manage IT-related projects, from network work to device rollouts, so they are delivered on track."
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Short text",
+"section": "Explore IzuTrix Business IT and Digital Services",
+"default": "Explore Project Management"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Paragraph",
+"section": "Start With the Challenge You Need to Solve",
+"default": "Which service should I choose?"
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Section heading",
+"section": "Start With the Challenge You Need to Solve",
+"default": "Start With the Challenge You Need to Solve"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Paragraph",
+"section": "Start With the Challenge You Need to Solve",
+"default": "If your need touches more than one area, describe the outcome you want in your enquiry. We can help identify the most relevant starting point."
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">You need an IT technician at your offices for weeks or months</span><span class=\"a\"><small>Start with</small>Desktop Support</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">An employee needs help using workplace technology</span><span class=\"a\"><small>Start with</small>End User Support</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f060",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">You want more customers to find you on Google</span><span class=\"a\"><small>Start with</small>Digital Marketing</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f061",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">A repeated workflow may be suitable for automation</span><span class=\"a\"><small>Start with</small>AI Business Automation</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f062",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">A network fault, router or remote-access job needs a technician on site</span><span class=\"a\"><small>Start with</small>Dispatch Support</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f063",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">You are retiring laptops and need the hard drives destroyed</span><span class=\"a\"><small>Start with</small>System Recycling</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f064",
+"type": "text",
+"label": "Link / button text",
+"section": "Start With the Challenge You Need to Solve",
+"default": "<span class=\"q\">An IT project needs planning and coordination</span><span class=\"a\"><small>Start with</small>Project Management</span><i class=\"go\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M13.2 5.3 19.9 12l-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z\"></path></svg></i>"
+},
+{
+"key": "f065",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "What to expect"
+},
+{
+"key": "f066",
+"type": "text",
+"label": "Section heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems We Solve and What You Get"
+},
+{
+"key": "f067",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Real situations our customers bring to us, and what each service delivers."
+},
+{
+"key": "f068",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/repair-hands-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/repair-hands-r100-q68-320.webp 320w, {T}/assets/img/crops/repair-hands-r100-q68-400.webp 400w, {T}/assets/img/crops/repair-hands-r100-q68-480.webp 480w, {T}/assets/img/crops/repair-hands-r100-q68-560.webp 560w, {T}/assets/img/crops/repair-hands-r100-q68-640.webp 640w, {T}/assets/img/crops/repair-hands-r100-q68-768.webp 768w, {T}/assets/img/crops/repair-hands-r100-q68-960.webp 960w, {T}/assets/img/crops/repair-hands-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f069",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/desktop-support/\">Desktop Support</a>"
+},
+{
+"key": "f070",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "An IT technician at your offices for one week to a year, covering hardware, software and help for your staff."
+},
+{
+"key": "f071",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f072",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Your IT person is going on leave, maternity leave or a two-week holiday"
+},
+{
+"key": "f073",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Staff computers and software need daily attention nobody has time for"
+},
+{
+"key": "f074",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A busy period needs an extra pair of technical hands"
+},
+{
+"key": "f075",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f076",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A technician working inside your team, at your premises"
+},
+{
+"key": "f077",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Cover for one week, two weeks, a month, six months or a year"
+},
+{
+"key": "f078",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Hardware, software and help for staff in one placement"
+},
+{
+"key": "f079",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/hero-team-r100-q50-768.webp\" srcset=\"{T}/assets/img/crops/hero-team-r100-q50-320.webp 320w, {T}/assets/img/crops/hero-team-r100-q50-400.webp 400w, {T}/assets/img/crops/hero-team-r100-q50-480.webp 480w, {T}/assets/img/crops/hero-team-r100-q50-560.webp 560w, {T}/assets/img/crops/hero-team-r100-q50-640.webp 640w, {T}/assets/img/crops/hero-team-r100-q50-768.webp 768w, {T}/assets/img/crops/hero-team-r100-q50-960.webp 960w, {T}/assets/img/crops/hero-team-r100-q50-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f080",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/end-user-support/\">End User Support</a>"
+},
+{
+"key": "f081",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Help for employees stuck on a workplace application or a computer task, so problems are explained clearly and solved faster."
+},
+{
+"key": "f082",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f083",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Employees get stuck on a workplace application"
+},
+{
+"key": "f084",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Staff lose time because nobody can explain a technology problem"
+},
+{
+"key": "f085",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Support requests arrive with no clear details"
+},
+{
+"key": "f086",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f087",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Staff know where to go for help"
+},
+{
+"key": "f088",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Problems described clearly the first time"
+},
+{
+"key": "f089",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Less time lost to everyday technology issues"
+},
+{
+"key": "f090",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"960\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/network-cables-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/network-cables-r100-q68-320.webp 320w, {T}/assets/img/crops/network-cables-r100-q68-400.webp 400w, {T}/assets/img/crops/network-cables-r100-q68-480.webp 480w, {T}/assets/img/crops/network-cables-r100-q68-560.webp 560w, {T}/assets/img/crops/network-cables-r100-q68-640.webp 640w, {T}/assets/img/crops/network-cables-r100-q68-768.webp 768w, {T}/assets/img/crops/network-cables-r100-q68-960.webp 960w\" width=\"960\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f091",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/dispatch-support/\">Dispatch Support</a>"
+},
+{
+"key": "f092",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "A technician on site for a short visit to fix network faults, install routers and switches or set up remote access."
+},
+{
+"key": "f093",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f094",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "The office network is down or unreliable"
+},
+{
+"key": "f095",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A new router or switch needs mounting and setting up"
+},
+{
+"key": "f096",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Staff need remote access set up"
+},
+{
+"key": "f097",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A new IT service needs installing and commissioning"
+},
+{
+"key": "f098",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f099",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A technician on site for a short, focused visit, usually two to three hours"
+},
+{
+"key": "f100",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "The fix tested before the technician leaves"
+},
+{
+"key": "f101",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "No long contract for a one-off job"
+},
+{
+"key": "f102",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/screens-analyst-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/screens-analyst-r100-q68-320.webp 320w, {T}/assets/img/crops/screens-analyst-r100-q68-400.webp 400w, {T}/assets/img/crops/screens-analyst-r100-q68-480.webp 480w, {T}/assets/img/crops/screens-analyst-r100-q68-560.webp 560w, {T}/assets/img/crops/screens-analyst-r100-q68-640.webp 640w, {T}/assets/img/crops/screens-analyst-r100-q68-768.webp 768w, {T}/assets/img/crops/screens-analyst-r100-q68-960.webp 960w, {T}/assets/img/crops/screens-analyst-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f103",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/digital-marketing/\">Digital Marketing</a>"
+},
+{
+"key": "f104",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Google Ads, Google Analytics and website visibility to help customers find your business online."
+},
+{
+"key": "f105",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f106",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Customers cannot find your business on Google"
+},
+{
+"key": "f107",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "You pay for ads but cannot tell which ones bring customers"
+},
+{
+"key": "f108",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Nobody knows where your website visitors come from"
+},
+{
+"key": "f109",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f110",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Google Ads in front of people already searching for you"
+},
+{
+"key": "f111",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Google Analytics reports that show what works"
+},
+{
+"key": "f112",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A website that search engines can find"
+},
+{
+"key": "f113",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/datacenter-racks-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/datacenter-racks-r100-q68-320.webp 320w, {T}/assets/img/crops/datacenter-racks-r100-q68-400.webp 400w, {T}/assets/img/crops/datacenter-racks-r100-q68-480.webp 480w, {T}/assets/img/crops/datacenter-racks-r100-q68-560.webp 560w, {T}/assets/img/crops/datacenter-racks-r100-q68-640.webp 640w, {T}/assets/img/crops/datacenter-racks-r100-q68-768.webp 768w, {T}/assets/img/crops/datacenter-racks-r100-q68-960.webp 960w, {T}/assets/img/crops/datacenter-racks-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f114",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/ai-business-automation/\">AI Business Automation</a>"
+},
+{
+"key": "f115",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Automate repeated work such as retyping data, routine enquiries and weekly reports, with people checking the results."
+},
+{
+"key": "f116",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f117",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Staff retype the same information into several systems"
+},
+{
+"key": "f118",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Routine enquiries take hours to answer"
+},
+{
+"key": "f119",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Recurring reports are built by hand every week"
+},
+{
+"key": "f120",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f121",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Time back from repetitive tasks"
+},
+{
+"key": "f122",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A clear check on whether a task is worth automating"
+},
+{
+"key": "f123",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "People still review the results where mistakes matter"
+},
+{
+"key": "f124",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/recyclers-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/recyclers-r100-q68-320.webp 320w, {T}/assets/img/crops/recyclers-r100-q68-400.webp 400w, {T}/assets/img/crops/recyclers-r100-q68-480.webp 480w, {T}/assets/img/crops/recyclers-r100-q68-560.webp 560w, {T}/assets/img/crops/recyclers-r100-q68-640.webp 640w, {T}/assets/img/crops/recyclers-r100-q68-768.webp 768w, {T}/assets/img/crops/recyclers-r100-q68-960.webp 960w, {T}/assets/img/crops/recyclers-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f125",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/system-recycling/\">System Recycling</a>"
+},
+{
+"key": "f126",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Retired laptops wiped, hard drives removed and destroyed, with a certificate of destruction when you need one."
+},
+{
+"key": "f127",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f128",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "You are phasing out a batch of laptops, even several hundred"
+},
+{
+"key": "f129",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Company policy says hard drives must be destroyed"
+},
+{
+"key": "f130",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Auditors or clients ask for proof of data destruction"
+},
+{
+"key": "f131",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f132",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Every system wiped and every hard drive removed"
+},
+{
+"key": "f133",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Drives physically destroyed by a specialist company"
+},
+{
+"key": "f134",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A certificate of destruction listing each serial number"
+},
+{
+"key": "f135",
+"type": "image",
+"label": "Photo",
+"section": "Problems We Solve and What You Get",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1200\" loading=\"lazy\" sizes=\"(max-width: 900px) 120px, 150px\" src=\"{T}/assets/img/crops/team-brainstorm-r100-q68-768.webp\" srcset=\"{T}/assets/img/crops/team-brainstorm-r100-q68-320.webp 320w, {T}/assets/img/crops/team-brainstorm-r100-q68-400.webp 400w, {T}/assets/img/crops/team-brainstorm-r100-q68-480.webp 480w, {T}/assets/img/crops/team-brainstorm-r100-q68-560.webp 560w, {T}/assets/img/crops/team-brainstorm-r100-q68-640.webp 640w, {T}/assets/img/crops/team-brainstorm-r100-q68-768.webp 768w, {T}/assets/img/crops/team-brainstorm-r100-q68-960.webp 960w, {T}/assets/img/crops/team-brainstorm-r100-q68-1200.webp 1200w\" width=\"1200\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 120px, 150px",
+"loading": "lazy"
+}
+},
+{
+"key": "f136",
+"type": "text",
+"label": "Sub-heading",
+"section": "Problems We Solve and What You Get",
+"default": "<a href=\"/project-management/\">Project Management</a>"
+},
+{
+"key": "f137",
+"type": "text",
+"label": "Paragraph",
+"section": "Problems We Solve and What You Get",
+"default": "Planning and coordinating IT projects, from network work to device rollouts, so they are delivered on track."
+},
+{
+"key": "f138",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "Problems we solve"
+},
+{
+"key": "f139",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "An office network upgrade has too many moving parts"
+},
+{
+"key": "f140",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "New laptops must reach every member of staff"
+},
+{
+"key": "f141",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Old equipment has to be retired without losing track of it"
+},
+{
+"key": "f142",
+"type": "text",
+"label": "Small heading",
+"section": "Problems We Solve and What You Get",
+"default": "What you get"
+},
+{
+"key": "f143",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "One plan with clear owners and dates"
+},
+{
+"key": "f144",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "Regular progress updates"
+},
+{
+"key": "f145",
+"type": "text",
+"label": "List item",
+"section": "Problems We Solve and What You Get",
+"default": "A clean handover when the work is done"
+},
+{
+"key": "f146",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "How it works"
+},
+{
+"key": "f147",
+"type": "text",
+"label": "Section heading",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "A Clear Process for Your Service Enquiry"
+},
+{
+"key": "f148",
+"type": "text",
+"label": "Paragraph",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "Tell us the issue or objective, the service you are considering and any relevant context. We clarify the request, agree what the work covers, identify responsibilities and confirm the next step before work begins."
+},
+{
+"key": "f149",
+"type": "text",
+"label": "List item",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "Tell us the issue"
+},
+{
+"key": "f150",
+"type": "text",
+"label": "List item",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "We clarify the request"
+},
+{
+"key": "f151",
+"type": "text",
+"label": "List item",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "Agree what the work covers"
+},
+{
+"key": "f152",
+"type": "text",
+"label": "List item",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "Confirm the next step"
+},
+{
+"key": "f153",
+"type": "text",
+"label": "Button text",
+"section": "A Clear Process for Your Service Enquiry",
+"default": "Talk to Us About Your Needs <span class=\"arr\">→</span>"
+},
+{
+"key": "f154",
+"type": "text",
+"label": "Paragraph",
+"section": "Not Sure Which Service Is Right?",
+"default": "Get in touch"
+},
+{
+"key": "f155",
+"type": "text",
+"label": "Section heading",
+"section": "Not Sure Which Service Is Right?",
+"default": "Not Sure Which Service Is Right?"
+},
+{
+"key": "f156",
+"type": "text",
+"label": "Paragraph",
+"section": "Not Sure Which Service Is Right?",
+"default": "You do not need to know the technical name for the support you need. Describe what is happening, who is affected and what you are trying to achieve. We will direct your enquiry to the appropriate service."
+},
+{
+"key": "f157",
+"type": "text",
+"label": "Button text",
+"section": "Not Sure Which Service Is Right?",
+"default": "Send My Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f158",
+"type": "text",
+"label": "List item",
+"section": "Not Sure Which Service Is Right?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f159",
+"type": "text",
+"label": "List item",
+"section": "Not Sure Which Service Is Right?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f160",
+"type": "text",
+"label": "List item",
+"section": "Not Sure Which Service Is Right?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f161",
+"type": "image",
+"label": "Photo",
+"section": "Not Sure Which Service Is Right?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"510\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/rack-technician-768.webp\" srcset=\"{T}/assets/img/photos/rack-technician-320.webp 320w, {T}/assets/img/photos/rack-technician-400.webp 400w, {T}/assets/img/photos/rack-technician-480.webp 480w, {T}/assets/img/photos/rack-technician-560.webp 560w, {T}/assets/img/photos/rack-technician-640.webp 640w, {T}/assets/img/photos/rack-technician-768.webp 768w, {T}/assets/img/photos/rack-technician-960.webp 960w, {T}/assets/img/photos/rack-technician-1200.webp 1200w, {T}/assets/img/photos/rack-technician-1440.webp 1440w, {T}/assets/img/photos/rack-technician.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

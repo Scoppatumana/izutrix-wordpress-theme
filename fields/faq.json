@@ -1,0 +1,395 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "Frequently Asked Questions About IzuTrix",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"914\" sizes=\"100vw\" src=\"{T}/assets/img/crops/rack-cables-r210-q48-768.webp\" srcset=\"{T}/assets/img/crops/rack-cables-r210-q48-320.webp 320w, {T}/assets/img/crops/rack-cables-r210-q48-400.webp 400w, {T}/assets/img/crops/rack-cables-r210-q48-480.webp 480w, {T}/assets/img/crops/rack-cables-r210-q48-560.webp 560w, {T}/assets/img/crops/rack-cables-r210-q48-640.webp 640w, {T}/assets/img/crops/rack-cables-r210-q48-768.webp 768w, {T}/assets/img/crops/rack-cables-r210-q48-960.webp 960w, {T}/assets/img/crops/rack-cables-r210-q48-1200.webp 1200w, {T}/assets/img/crops/rack-cables-r210-q48-1440.webp 1440w, {T}/assets/img/crops/rack-cables-r210-q48-1920.webp 1920w\" width=\"1920\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Frequently Asked Questions About IzuTrix",
+"default": "Frequently Asked Questions"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Frequently Asked Questions About IzuTrix",
+"default": "Frequently Asked Questions About IzuTrix"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "Frequently Asked Questions About IzuTrix",
+"default": "Quick answers about what we do, how our services work and what to include when you get in touch. Can't find your question? Ask our team."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Section heading",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Common Questions About IzuTrix and Our Services"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Sub-heading",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "General questions"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "What services does IzuTrix provide?"
+},
+{
+"key": "f008",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Seven: Desktop Support, End User Support, Dispatch Support, Digital Marketing, AI Business Automation, System Recycling and Project Management. Each one has its own page on our <a href=\"/services/\">Services page</a>."
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Which businesses can use your services?"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Any business or organisation that relies on computers, a network or a website, from a small office to a company retiring hundreds of laptops at once."
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How do I choose the right service?"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Need a technician with your team for weeks or months? <a href=\"/desktop-support/\">Desktop Support</a>. One job on site, such as a network fault? <a href=\"/dispatch-support/\">Dispatch Support</a>. Not sure? Describe the problem and we will point you to the right service."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How much do IzuTrix services cost?"
+},
+{
+"key": "f014",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "It depends on the service and the work involved. We explain the scope and the price before any work starts."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "What should I include in my enquiry?"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Your business name, how to reach you, the service you are interested in and what you want to achieve. Never send passwords or login details through the form."
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How can I contact IzuTrix?"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Use the form on our <a href=\"/contact/\">Contact page</a>, email <a href=\"mailto:{email}\">{email}</a> or message us on <a href=\"https://www.linkedin.com/company/izutrix\" rel=\"noopener\" target=\"_blank\">LinkedIn</a>."
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Sub-heading",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Questions about our services"
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How quickly can I get a technician?"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "It depends on the job and where you are. Tell us the problem, your address and how urgent it is, and we will confirm the earliest time a technician can be on site. If something is down now, say so at the top of your enquiry."
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Can I request support for multiple locations?"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Yes. List each site in one enquiry with its address and what is needed there, and we will plan the visits or placements for each location."
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "What is the difference between Desktop Support and Dispatch Support?"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Both bring an IzuTrix technician to your premises. Dispatch Support is a short visit, usually two to three hours, to fix one problem. Desktop Support places a technician with your team for an agreed period."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How long can a Desktop Support technician stay?"
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "As long as you need: one week, two weeks, one month, six months or a full year. Many businesses use it to cover IT staff on leave."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "How does your AI automation service work?"
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "You pick one repetitive task. We map its steps, check whether it is worth automating and what could go wrong, agree what stays with your people, then test it with real examples before it goes live. <a href=\"/ai-business-automation/\">More on AI Business Automation</a>."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Which digital marketing services do you offer?"
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Google Ads, Google Analytics and search visibility for your website, so customers can find you and you can see what works."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "What happens to our data when equipment is recycled?"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Each system is wiped, then the hard drives are removed and physically destroyed. If you need proof, you receive a certificate listing every drive's serial number."
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Can you support equipment from another provider?"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Often, yes. Tell us what you use today and we will confirm whether we can help."
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Section heading",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Still Have a Question?"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Tell us what you are trying to solve and we will help direct your enquiry."
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Button text",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Get in Touch <span class=\"arr\">→</span>"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Section heading",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Service questions"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "Each service page answers questions about that service."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/desktop-support/\">Desktop Support</a>"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/end-user-support/\">End User Support</a>"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/dispatch-support/\">Dispatch Support</a>"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/digital-marketing/\">Digital Marketing</a>"
+},
+{
+"key": "f045",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/ai-business-automation/\">AI Business Automation</a>"
+},
+{
+"key": "f046",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/system-recycling/\">System Recycling</a>"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "List item",
+"section": "Common Questions About IzuTrix and Our Services",
+"default": "<a href=\"/project-management/\">Project Management</a>"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Paragraph",
+"section": "Still Have a Question?",
+"default": "Get in touch"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Section heading",
+"section": "Still Have a Question?",
+"default": "Still Have a Question?"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Paragraph",
+"section": "Still Have a Question?",
+"default": "Tell us what you are trying to solve and we will help direct your enquiry."
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Button text",
+"section": "Still Have a Question?",
+"default": "Get in Touch <span class=\"arr\">→</span>"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "List item",
+"section": "Still Have a Question?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "List item",
+"section": "Still Have a Question?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "List item",
+"section": "Still Have a Question?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f055",
+"type": "image",
+"label": "Photo",
+"section": "Still Have a Question?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"511\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/network-switches-768.webp\" srcset=\"{T}/assets/img/photos/network-switches-320.webp 320w, {T}/assets/img/photos/network-switches-400.webp 400w, {T}/assets/img/photos/network-switches-480.webp 480w, {T}/assets/img/photos/network-switches-560.webp 560w, {T}/assets/img/photos/network-switches-640.webp 640w, {T}/assets/img/photos/network-switches-768.webp 768w, {T}/assets/img/photos/network-switches-960.webp 960w, {T}/assets/img/photos/network-switches-1200.webp 1200w, {T}/assets/img/photos/network-switches-1440.webp 1440w, {T}/assets/img/photos/network-switches.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

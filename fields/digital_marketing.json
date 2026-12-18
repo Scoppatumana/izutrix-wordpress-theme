@@ -1,0 +1,449 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"487\" sizes=\"100vw\" src=\"{T}/assets/img/photos/screens-analyst-768.webp\" srcset=\"{T}/assets/img/photos/screens-analyst-320.webp 320w, {T}/assets/img/photos/screens-analyst-400.webp 400w, {T}/assets/img/photos/screens-analyst-480.webp 480w, {T}/assets/img/photos/screens-analyst-560.webp 560w, {T}/assets/img/photos/screens-analyst-640.webp 640w, {T}/assets/img/photos/screens-analyst-768.webp 768w, {T}/assets/img/photos/screens-analyst-960.webp 960w, {T}/assets/img/photos/screens-analyst-1200.webp 1200w, {T}/assets/img/photos/screens-analyst-1440.webp 1440w, {T}/assets/img/photos/screens-analyst.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "IzuTrix Digital Marketing"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "Digital Marketing That Helps Customers Find You on Google"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "Your customers search on Google before they buy. IzuTrix Digital Marketing helps make sure they find you. We focus on three things: Google Ads, Google Analytics and making your website visible online."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "That means reaching people who are already looking for what you offer, and having the data to see which efforts bring results."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "Talk to Us About Digital Marketing <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "Digital Marketing That Helps Customers Find You on Google",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "What Our Digital Marketing Covers",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/team-meeting-768.webp\" srcset=\"{T}/assets/img/photos/team-meeting-320.webp 320w, {T}/assets/img/photos/team-meeting-400.webp 400w, {T}/assets/img/photos/team-meeting-480.webp 480w, {T}/assets/img/photos/team-meeting-560.webp 560w, {T}/assets/img/photos/team-meeting-640.webp 640w, {T}/assets/img/photos/team-meeting-768.webp 768w, {T}/assets/img/photos/team-meeting-960.webp 960w, {T}/assets/img/photos/team-meeting-1200.webp 1200w, {T}/assets/img/photos/team-meeting-1440.webp 1440w, {T}/assets/img/photos/team-meeting.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "What Our Digital Marketing Covers",
+"default": "Digital Marketing"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "What Our Digital Marketing Covers",
+"default": "What Our Digital Marketing Covers"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "What Our Digital Marketing Covers",
+"default": "We keep our digital marketing focused on search, where people are actively looking for a business like yours, and on data you can measure."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "What Our Digital Marketing Covers",
+"default": "Google Ads campaigns that put your business in front of people searching for your services."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "What Our Digital Marketing Covers",
+"default": "Google Analytics setup and reporting, so you can see where visitors come from and what they do."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "What Our Digital Marketing Covers",
+"default": "Website visibility work, so your site can be found in search results."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "Button text",
+"section": "What Our Digital Marketing Covers",
+"default": "Talk to Us About Digital Marketing <span class=\"arr\">→</span>"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Paragraph",
+"section": "Help us understand your goals",
+"default": "Before you get in touch"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Section heading",
+"section": "Help us understand your goals",
+"default": "Help us understand your goals"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Paragraph",
+"section": "Help us understand your goals",
+"default": "Tell us about your business, the customers you want to reach, your website address and whether you already use Google Ads or Google Analytics. If you have reports, mention them, but do not send login details through the form."
+},
+{
+"key": "f019",
+"type": "text",
+"label": "List item",
+"section": "Help us understand your goals",
+"default": "Your business and customers"
+},
+{
+"key": "f020",
+"type": "text",
+"label": "List item",
+"section": "Help us understand your goals",
+"default": "Your website address"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "List item",
+"section": "Help us understand your goals",
+"default": "Any current Google Ads activity"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "List item",
+"section": "Help us understand your goals",
+"default": "Whether Google Analytics is set up"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Paragraph",
+"section": "How we approach your digital marketing",
+"default": "The process"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Section heading",
+"section": "How we approach your digital marketing",
+"default": "How we approach your digital marketing"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we approach your digital marketing",
+"default": "Understand your goals."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Paragraph",
+"section": "How we approach your digital marketing",
+"default": "We learn about your business, your customers and what you want online marketing to achieve."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we approach your digital marketing",
+"default": "Review where you are."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Paragraph",
+"section": "How we approach your digital marketing",
+"default": "We look at your website, any Google Ads campaigns and your analytics data."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we approach your digital marketing",
+"default": "Set up and run the work."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Paragraph",
+"section": "How we approach your digital marketing",
+"default": "We set up or improve your Google Ads, Google Analytics and website visibility."
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Sub-heading",
+"section": "How we approach your digital marketing",
+"default": "Measure and improve."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Paragraph",
+"section": "How we approach your digital marketing",
+"default": "We use your analytics data to see what is working and adjust the plan."
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Paragraph",
+"section": "Our digital marketing services",
+"default": "Digital Marketing"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Section heading",
+"section": "Our digital marketing services",
+"default": "Our digital marketing services"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "List item",
+"section": "Our digital marketing services",
+"default": "Google Ads"
+},
+{
+"key": "f036",
+"type": "text",
+"label": "List item",
+"section": "Our digital marketing services",
+"default": "Google Analytics"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "List item",
+"section": "Our digital marketing services",
+"default": "Website visibility (SEO)"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "Questions"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Section heading",
+"section": "Digital Marketing FAQs",
+"default": "Digital Marketing FAQs"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "Common questions about Digital Marketing. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Text",
+"section": "Digital Marketing FAQs",
+"default": "Do you run Google Ads campaigns?"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "Yes. Google Ads is one of our core digital marketing services, alongside Google Analytics and website visibility."
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Text",
+"section": "Digital Marketing FAQs",
+"default": "Why does Google Analytics matter?"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "It shows where your visitors come from, which pages they view and what they do on your site, so decisions about your marketing are based on real data."
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Text",
+"section": "Digital Marketing FAQs",
+"default": "Can you guarantee a first-page Google ranking?"
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "No one can honestly guarantee a ranking. What we do is improve your website's visibility, run targeted Google Ads and use Google Analytics to show you what is working."
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Text",
+"section": "Digital Marketing FAQs",
+"default": "What should I prepare before contacting IzuTrix?"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Paragraph",
+"section": "Digital Marketing FAQs",
+"default": "Share your business goal, the customers you want to reach and your website address. If you already use Google Ads or Google Analytics, mention it; do not send login details through the enquiry form."
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For workflow design and repetitive digital tasks, see AI Business Automation. For an IT project that needs planning, see Project Management. Browse all IzuTrix Services for other support options."
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">Digital and Workflow Services</span><b>AI Business Automation</b><span class=\"tlink\">Explore AI Business Automation</span>"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT Projects and Equipment</span><b>Project Management</b><span class=\"tlink\">Explore Project Management</span>"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Paragraph",
+"section": "Want more customers to find you on Google?",
+"default": "Get in touch"
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Section heading",
+"section": "Want more customers to find you on Google?",
+"default": "Want more customers to find you on Google?"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Paragraph",
+"section": "Want more customers to find you on Google?",
+"default": "Tell us about your business and your website, and we will get back to you."
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Button text",
+"section": "Want more customers to find you on Google?",
+"default": "Send My Digital Marketing Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "List item",
+"section": "Want more customers to find you on Google?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f060",
+"type": "text",
+"label": "List item",
+"section": "Want more customers to find you on Google?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f061",
+"type": "text",
+"label": "List item",
+"section": "Want more customers to find you on Google?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f062",
+"type": "image",
+"label": "Photo",
+"section": "Want more customers to find you on Google?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"487\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/screens-analyst-768.webp\" srcset=\"{T}/assets/img/photos/screens-analyst-320.webp 320w, {T}/assets/img/photos/screens-analyst-400.webp 400w, {T}/assets/img/photos/screens-analyst-480.webp 480w, {T}/assets/img/photos/screens-analyst-560.webp 560w, {T}/assets/img/photos/screens-analyst-640.webp 640w, {T}/assets/img/photos/screens-analyst-768.webp 768w, {T}/assets/img/photos/screens-analyst-960.webp 960w, {T}/assets/img/photos/screens-analyst-1200.webp 1200w, {T}/assets/img/photos/screens-analyst-1440.webp 1440w, {T}/assets/img/photos/screens-analyst.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

@@ -1,0 +1,435 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos/recyclers-768.webp\" srcset=\"{T}/assets/img/photos/recyclers-320.webp 320w, {T}/assets/img/photos/recyclers-400.webp 400w, {T}/assets/img/photos/recyclers-480.webp 480w, {T}/assets/img/photos/recyclers-560.webp 560w, {T}/assets/img/photos/recyclers-640.webp 640w, {T}/assets/img/photos/recyclers-768.webp 768w, {T}/assets/img/photos/recyclers-960.webp 960w, {T}/assets/img/photos/recyclers-1200.webp 1200w, {T}/assets/img/photos/recyclers-1440.webp 1440w, {T}/assets/img/photos/recyclers.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "IzuTrix System Recycling"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "System Recycling: Secure Disposal of Business Computers"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "When your business phases out old laptops and computers, the data on them has to be dealt with properly. IzuTrix System Recycling handles the process for you, whether you are retiring a handful of machines or several hundred."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "We wipe the systems, remove the hard drives and make sure they are destroyed. If your company needs proof, we provide a certificate of destruction."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "Ask About System Recycling <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "System Recycling: Secure Disposal of Business Computers",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "When Businesses Use System Recycling",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/laptop-repair-768.webp\" srcset=\"{T}/assets/img/photos/laptop-repair-320.webp 320w, {T}/assets/img/photos/laptop-repair-400.webp 400w, {T}/assets/img/photos/laptop-repair-480.webp 480w, {T}/assets/img/photos/laptop-repair-560.webp 560w, {T}/assets/img/photos/laptop-repair-640.webp 640w, {T}/assets/img/photos/laptop-repair-768.webp 768w, {T}/assets/img/photos/laptop-repair-960.webp 960w, {T}/assets/img/photos/laptop-repair-1200.webp 1200w, {T}/assets/img/photos/laptop-repair.webp 1368w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "When Businesses Use System Recycling",
+"default": "System Recycling"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "When Businesses Use System Recycling",
+"default": "When Businesses Use System Recycling"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "When Businesses Use System Recycling",
+"default": "Companies replace equipment all the time: a laptop refresh, an office move or a policy that devices must be retired after a set period. Every one of those machines holds business data, so it needs a careful exit."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Use System Recycling",
+"default": "You are phasing out a batch of laptops or computers."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Use System Recycling",
+"default": "Your policy requires hard drives to be removed and destroyed."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Use System Recycling",
+"default": "You need a certificate of destruction for your records."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "When Businesses Use System Recycling",
+"default": "You want the whole process handled for you."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Button text",
+"section": "When Businesses Use System Recycling",
+"default": "Ask About System Recycling <span class=\"arr\">→</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "The process"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "How System Recycling works",
+"default": "How System Recycling works"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Sub-heading",
+"section": "How System Recycling works",
+"default": "Tell us what you are retiring."
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "Share the number and type of devices and where they are."
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Sub-heading",
+"section": "How System Recycling works",
+"default": "Wipe the systems."
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "Each device is wiped before anything else happens."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Sub-heading",
+"section": "How System Recycling works",
+"default": "Remove the hard drives."
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "The hard drive is taken out of every device."
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Sub-heading",
+"section": "How System Recycling works",
+"default": "Destroy the drives."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "The drives are physically destroyed. When you need a certificate, they go to a specialist destruction company that breaks them into pieces or burns them."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Sub-heading",
+"section": "How System Recycling works",
+"default": "Receive your certificate."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Paragraph",
+"section": "How System Recycling works",
+"default": "The destruction company issues a certificate confirming how many drives it received from your company and their serial numbers. We return it to you."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "What System Recycling covers",
+"default": "System Recycling"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Section heading",
+"section": "What System Recycling covers",
+"default": "What System Recycling covers"
+},
+{
+"key": "f031",
+"type": "text",
+"label": "List item",
+"section": "What System Recycling covers",
+"default": "Wiping each system before it leaves service"
+},
+{
+"key": "f032",
+"type": "text",
+"label": "List item",
+"section": "What System Recycling covers",
+"default": "Removing the hard drive from every device"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "List item",
+"section": "What System Recycling covers",
+"default": "Physical destruction of the hard drives"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "List item",
+"section": "What System Recycling covers",
+"default": "Destruction by a specialist company, which breaks the drives into pieces or burns them, when a certificate is required"
+},
+{
+"key": "f035",
+"type": "text",
+"label": "List item",
+"section": "What System Recycling covers",
+"default": "A certificate of destruction listing the number of drives and their serial numbers"
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "Questions"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Section heading",
+"section": "System Recycling FAQs",
+"default": "System Recycling FAQs"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "Common questions about System Recycling. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Text",
+"section": "System Recycling FAQs",
+"default": "What happens to the data on our old laptops?"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "The systems are wiped first. The hard drives are then removed and physically destroyed, so the data goes with them."
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Text",
+"section": "System Recycling FAQs",
+"default": "What is a certificate of destruction?"
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "It is a document from the destruction company confirming that it received a stated number of hard drives from your company, listed by serial number, for destruction. We hand it back to you for your records."
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Text",
+"section": "System Recycling FAQs",
+"default": "Can you handle large numbers of devices?"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "Yes. System Recycling is built for businesses phasing out equipment in bulk, for example several hundred laptops at once."
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Text",
+"section": "System Recycling FAQs",
+"default": "Do we need a certificate of destruction?"
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Paragraph",
+"section": "System Recycling FAQs",
+"default": "That is your choice. Some companies only need the drives destroyed; others require a certificate as proof. Tell us which you need when you get in touch."
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Replacing equipment as part of a wider IT project? See Project Management. For support with the computers you are keeping, see Desktop Support."
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT Projects and Equipment</span><b>Project Management</b><span class=\"tlink\">Explore Project Management</span>"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>Desktop Support</b><span class=\"tlink\">See how Desktop Support works</span>"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "Retiring business computers?",
+"default": "Get in touch"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Section heading",
+"section": "Retiring business computers?",
+"default": "Retiring business computers?"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Paragraph",
+"section": "Retiring business computers?",
+"default": "Tell us how many devices you have and whether you need a certificate of destruction."
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Button text",
+"section": "Retiring business computers?",
+"default": "Send My System Recycling Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "List item",
+"section": "Retiring business computers?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f058",
+"type": "text",
+"label": "List item",
+"section": "Retiring business computers?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "List item",
+"section": "Retiring business computers?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f060",
+"type": "image",
+"label": "Photo",
+"section": "Retiring business computers?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/recyclers-768.webp\" srcset=\"{T}/assets/img/photos/recyclers-320.webp 320w, {T}/assets/img/photos/recyclers-400.webp 400w, {T}/assets/img/photos/recyclers-480.webp 480w, {T}/assets/img/photos/recyclers-560.webp 560w, {T}/assets/img/photos/recyclers-640.webp 640w, {T}/assets/img/photos/recyclers-768.webp 768w, {T}/assets/img/photos/recyclers-960.webp 960w, {T}/assets/img/photos/recyclers-1200.webp 1200w, {T}/assets/img/photos/recyclers-1440.webp 1440w, {T}/assets/img/photos/recyclers.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

@@ -1,0 +1,511 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"914\" sizes=\"100vw\" src=\"{T}/assets/img/crops/rack-cables-r210-q48-768.webp\" srcset=\"{T}/assets/img/crops/rack-cables-r210-q48-320.webp 320w, {T}/assets/img/crops/rack-cables-r210-q48-400.webp 400w, {T}/assets/img/crops/rack-cables-r210-q48-480.webp 480w, {T}/assets/img/crops/rack-cables-r210-q48-560.webp 560w, {T}/assets/img/crops/rack-cables-r210-q48-640.webp 640w, {T}/assets/img/crops/rack-cables-r210-q48-768.webp 768w, {T}/assets/img/crops/rack-cables-r210-q48-960.webp 960w, {T}/assets/img/crops/rack-cables-r210-q48-1200.webp 1200w, {T}/assets/img/crops/rack-cables-r210-q48-1440.webp 1440w, {T}/assets/img/crops/rack-cables-r210-q48-1920.webp 1920w\" width=\"1920\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "IzuTrix Dispatch Support"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "IT Dispatch Support: A Technician On Site When You Need One"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "In IT, dispatch support means sending a technician to your premises for a short, focused visit to fix a problem. With IzuTrix Dispatch Support, a technician comes to your business, usually for two to three hours, to sort out the issue and get your team working again."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "It might be a network problem, a router or switch that needs mounting and setting up, remote access for your staff, or a new service that needs commissioning."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "Request Dispatch Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "IT Dispatch Support: A Technician On Site When You Need One",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "When to Call for Dispatch Support",
+"default": "<img alt=\"\" decoding=\"async\" height=\"432\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/network-cables-768.webp\" srcset=\"{T}/assets/img/photos/network-cables-320.webp 320w, {T}/assets/img/photos/network-cables-400.webp 400w, {T}/assets/img/photos/network-cables-480.webp 480w, {T}/assets/img/photos/network-cables-560.webp 560w, {T}/assets/img/photos/network-cables-640.webp 640w, {T}/assets/img/photos/network-cables-768.webp 768w, {T}/assets/img/photos/network-cables-960.webp 960w, {T}/assets/img/photos/network-cables-1200.webp 1200w, {T}/assets/img/photos/network-cables-1440.webp 1440w, {T}/assets/img/photos/network-cables.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "When to Call for Dispatch Support",
+"default": "Dispatch Support"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "When to Call for Dispatch Support",
+"default": "When to Call for Dispatch Support"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "When to Call for Dispatch Support",
+"default": "Dispatch Support is for specific IT jobs that need someone on site, but not a technician for weeks or months. Our technician comes in, deals with the problem and leaves your systems working."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "When to Call for Dispatch Support",
+"default": "Your network is down or not working properly."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "When to Call for Dispatch Support",
+"default": "A router or switch needs to be mounted and set up."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "When to Call for Dispatch Support",
+"default": "Your staff need remote access set up."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "When to Call for Dispatch Support",
+"default": "A new IT service needs to be installed and commissioned."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Button text",
+"section": "When to Call for Dispatch Support",
+"default": "Request Dispatch Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "Help us prepare for the visit",
+"default": "Before you get in touch"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "Help us prepare for the visit",
+"default": "Help us prepare for the visit"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Paragraph",
+"section": "Help us prepare for the visit",
+"default": "Tell us what the problem is, where your premises are, what equipment is involved and when the technician can get on site. The more we know before the visit, the faster the problem can be fixed."
+},
+{
+"key": "f020",
+"type": "text",
+"label": "List item",
+"section": "Help us prepare for the visit",
+"default": "What the problem is"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "List item",
+"section": "Help us prepare for the visit",
+"default": "Your site address"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "List item",
+"section": "Help us prepare for the visit",
+"default": "The equipment involved"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "List item",
+"section": "Help us prepare for the visit",
+"default": "When the site is accessible"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "The process"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Section heading",
+"section": "How Dispatch Support works",
+"default": "How Dispatch Support works"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Dispatch Support works",
+"default": "Tell us the problem."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "Describe the fault or the job, and where your premises are."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Dispatch Support works",
+"default": "We plan the visit."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "We confirm what is needed and agree a time for the technician to come on site."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Dispatch Support works",
+"default": "The technician comes on site."
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "An IzuTrix technician arrives and works on the problem directly."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Dispatch Support works",
+"default": "Fix and test."
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "The issue is resolved or the equipment is installed, then checked to make sure it works."
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Sub-heading",
+"section": "How Dispatch Support works",
+"default": "Report back."
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Paragraph",
+"section": "How Dispatch Support works",
+"default": "We tell you what was done and anything that needs follow-up."
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Choosing the right service"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Section heading",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Dispatch Support or Desktop Support?"
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Both services bring an IzuTrix technician to your premises. Dispatch Support is a short visit, usually a few hours, to fix one specific problem. Desktop Support is a contract: a technician works with your team for weeks or months, for example while a member of your IT staff is on leave."
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Short text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "This page"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Bold text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Dispatch Support"
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support or Desktop Support?",
+"default": "A short on-site visit to fix a specific IT problem."
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "You are here"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Short text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Related service"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Bold text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Desktop Support"
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support or Desktop Support?",
+"default": "A technician on site for an agreed contract, from one week to a year."
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Short text",
+"section": "Dispatch Support or Desktop Support?",
+"default": "Go to Desktop Support"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "Questions"
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Section heading",
+"section": "Dispatch Support FAQs",
+"default": "Dispatch Support FAQs"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "Common questions about Dispatch Support. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Text",
+"section": "Dispatch Support FAQs",
+"default": "Is Dispatch Support about deliveries or logistics?"
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "No. Dispatch Support is an IT service. It means sending a technician to your premises to fix an IT problem, such as a network fault, or to install and set up equipment."
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Text",
+"section": "Dispatch Support FAQs",
+"default": "How long does a dispatch visit take?"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "Most visits are short, often around two to three hours, depending on the problem."
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Text",
+"section": "Dispatch Support FAQs",
+"default": "What can a technician do during a visit?"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "Typical jobs include fixing network problems, mounting and configuring routers and switches, setting up remote access and helping commission a new service."
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Text",
+"section": "Dispatch Support FAQs",
+"default": "What if we need support for longer than one visit?"
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Paragraph",
+"section": "Dispatch Support FAQs",
+"default": "If you need a technician with your team for weeks or months, <a href=\"/desktop-support/\">Desktop Support</a> is the better fit."
+},
+{
+"key": "f058",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f060",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For a technician on site for weeks or months, see Desktop Support. For a larger piece of IT work that needs planning, see Project Management. For all options, visit Business IT Services."
+},
+{
+"key": "f061",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>Desktop Support</b><span class=\"tlink\">See how Desktop Support works</span>"
+},
+{
+"key": "f062",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT Projects and Equipment</span><b>Project Management</b><span class=\"tlink\">Explore Project Management</span>"
+},
+{
+"key": "f063",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f064",
+"type": "text",
+"label": "Paragraph",
+"section": "Got an IT problem that needs someone on site?",
+"default": "Get in touch"
+},
+{
+"key": "f065",
+"type": "text",
+"label": "Section heading",
+"section": "Got an IT problem that needs someone on site?",
+"default": "Got an IT problem that needs someone on site?"
+},
+{
+"key": "f066",
+"type": "text",
+"label": "Paragraph",
+"section": "Got an IT problem that needs someone on site?",
+"default": "Tell us what is happening and where, and we will get back to you to arrange a visit."
+},
+{
+"key": "f067",
+"type": "text",
+"label": "Button text",
+"section": "Got an IT problem that needs someone on site?",
+"default": "Send My Dispatch Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f068",
+"type": "text",
+"label": "List item",
+"section": "Got an IT problem that needs someone on site?",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f069",
+"type": "text",
+"label": "List item",
+"section": "Got an IT problem that needs someone on site?",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f070",
+"type": "text",
+"label": "List item",
+"section": "Got an IT problem that needs someone on site?",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f071",
+"type": "image",
+"label": "Photo",
+"section": "Got an IT problem that needs someone on site?",
+"default": "<img alt=\"\" decoding=\"async\" height=\"1156\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 470px\" src=\"{T}/assets/img/photos/rack-cables-768.webp\" srcset=\"{T}/assets/img/photos/rack-cables-320.webp 320w, {T}/assets/img/photos/rack-cables-400.webp 400w, {T}/assets/img/photos/rack-cables-480.webp 480w, {T}/assets/img/photos/rack-cables-560.webp 560w, {T}/assets/img/photos/rack-cables-640.webp 640w, {T}/assets/img/photos/rack-cables-768.webp 768w, {T}/assets/img/photos/rack-cables-960.webp 960w, {T}/assets/img/photos/rack-cables-1200.webp 1200w, {T}/assets/img/photos/rack-cables-1440.webp 1440w, {T}/assets/img/photos/rack-cables.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 470px",
+"loading": "lazy"
+}
+}
+]

@@ -1,0 +1,217 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"432\" sizes=\"100vw\" src=\"{T}/assets/img/photos/network-cables-768.webp\" srcset=\"{T}/assets/img/photos/network-cables-320.webp 320w, {T}/assets/img/photos/network-cables-400.webp 400w, {T}/assets/img/photos/network-cables-480.webp 480w, {T}/assets/img/photos/network-cables-560.webp 560w, {T}/assets/img/photos/network-cables-640.webp 640w, {T}/assets/img/photos/network-cables-768.webp 768w, {T}/assets/img/photos/network-cables-960.webp 960w, {T}/assets/img/photos/network-cables-1200.webp 1200w, {T}/assets/img/photos/network-cables-1440.webp 1440w, {T}/assets/img/photos/network-cables.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "Contact IzuTrix"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "Contact IzuTrix About Your Business Needs"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "<a href=\"#enquiry\">Use the form below</a> to contact IzuTrix about a service, ask a question or describe a business technology need. A few clear details help us understand your enquiry and direct it to the right service."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Button text",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "Send My Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "Contact IzuTrix About Your Business Needs",
+"default": "Email {email}"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact IzuTrix About a Service",
+"default": "Send an enquiry"
+},
+{
+"key": "f008",
+"type": "text",
+"label": "Section heading",
+"section": "Contact IzuTrix About a Service",
+"default": "Contact IzuTrix About a Service"
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact IzuTrix About a Service",
+"default": "Please tell us:"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "List item",
+"section": "Contact IzuTrix About a Service",
+"default": "Your name and the best way to contact you."
+},
+{
+"key": "f011",
+"type": "text",
+"label": "List item",
+"section": "Contact IzuTrix About a Service",
+"default": "Your organisation's name."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "Contact IzuTrix About a Service",
+"default": "The service you are interested in, if known."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "Contact IzuTrix About a Service",
+"default": "What is happening or what you want to achieve."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "Contact IzuTrix About a Service",
+"default": "Any timing or access requirements that are important to the request."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "Sub-heading",
+"section": "Contact IzuTrix About a Service",
+"default": "After You Send Your Enquiry"
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact IzuTrix About a Service",
+"default": "We review the information you provide and identify the relevant service route. If we need more detail to understand the request, we will ask for it before the work is scoped."
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact Details",
+"default": "Contact details"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "Contact Details",
+"default": "Contact Details"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Bold text",
+"section": "Contact Details",
+"default": "Email"
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Link / button text",
+"section": "Contact Details",
+"default": "{email}"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Bold text",
+"section": "Contact Details",
+"default": "Telephone"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Link / button text",
+"section": "Contact Details",
+"default": "+33 2 77 07 62 99"
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Bold text",
+"section": "Contact Details",
+"default": "Business address"
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Short text",
+"section": "Contact Details",
+"default": "{address}"
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Bold text",
+"section": "Contact Details",
+"default": "Google Business Profile"
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Link / button text",
+"section": "Contact Details",
+"default": "View IzuTrix on Google Maps"
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Bold text",
+"section": "Contact Details",
+"default": "LinkedIn"
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Link / button text",
+"section": "Contact Details",
+"default": "Follow IzuTrix on LinkedIn"
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Link / button text",
+"section": "Contact Details",
+"default": "<span class=\"pin\"><svg aria-hidden=\"true\" class=\"ico\" viewbox=\"0 0 24 24\"><path d=\"M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z\"></path></svg></span><span class=\"txt\"><b>IzuTrix</b><span>801 Avenue des Champs Blancs<br/>35510 Cesson-Sévigné, France</span><span class=\"tlink\">Get directions</span></span>"
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact Details",
+"default": "Looking for something else? See our <a href=\"/services/\">services</a>, read the <a href=\"/faq/\">FAQ</a> or browse the <a href=\"/blog/\">blog</a>."
+}
+]

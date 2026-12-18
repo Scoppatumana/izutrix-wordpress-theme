@@ -1,0 +1,442 @@
+[
+{
+"key": "f001",
+"type": "image",
+"label": "Photo",
+"section": "End User IT Support for Your Business Team",
+"default": "<img alt=\"\" decoding=\"async\" fetchpriority=\"high\" height=\"546\" sizes=\"100vw\" src=\"{T}/assets/img/photos/hero-team-768.webp\" srcset=\"{T}/assets/img/photos/hero-team-320.webp 320w, {T}/assets/img/photos/hero-team-400.webp 400w, {T}/assets/img/photos/hero-team-480.webp 480w, {T}/assets/img/photos/hero-team-560.webp 560w, {T}/assets/img/photos/hero-team-640.webp 640w, {T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-960.webp 960w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w\" style=\"object-position:50% 50%\" width=\"768\"/>",
+"attrs": {
+"sizes": "100vw",
+"fetchpriority": "high",
+"style": "object-position:50% 50%"
+}
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "End User IT Support for Your Business Team",
+"default": "IzuTrix End User Support"
+},
+{
+"key": "f003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "End User IT Support for Your Business Team",
+"default": "End User IT Support for Your Business Team"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "Paragraph",
+"section": "End User IT Support for Your Business Team",
+"default": "When employees have trouble with the technology they rely on at work, even everyday tasks can become difficult. IzuTrix End User Support helps businesses address these challenges and gives employees a way to get assistance with their workplace technology."
+},
+{
+"key": "f005",
+"type": "text",
+"label": "Paragraph",
+"section": "End User IT Support for Your Business Team",
+"default": "Whether someone is struggling with an application or having difficulty completing a technology-related task, we're here to help your business find the appropriate support."
+},
+{
+"key": "f006",
+"type": "text",
+"label": "Button text",
+"section": "End User IT Support for Your Business Team",
+"default": "Talk to Us About End User Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "Button text",
+"section": "End User IT Support for Your Business Team",
+"default": "All Services"
+},
+{
+"key": "f008",
+"type": "image",
+"label": "Photo",
+"section": "When End User IT Support Can Help",
+"default": "<img alt=\"\" decoding=\"async\" height=\"433\" loading=\"lazy\" sizes=\"(max-width: 900px) 100vw, 45vw\" src=\"{T}/assets/img/photos/helpdesk-768.webp\" srcset=\"{T}/assets/img/photos/helpdesk-320.webp 320w, {T}/assets/img/photos/helpdesk-400.webp 400w, {T}/assets/img/photos/helpdesk-480.webp 480w, {T}/assets/img/photos/helpdesk-560.webp 560w, {T}/assets/img/photos/helpdesk-640.webp 640w, {T}/assets/img/photos/helpdesk-768.webp 768w, {T}/assets/img/photos/helpdesk-960.webp 960w, {T}/assets/img/photos/helpdesk-1200.webp 1200w, {T}/assets/img/photos/helpdesk-1440.webp 1440w, {T}/assets/img/photos/helpdesk.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 100vw, 45vw",
+"loading": "lazy"
+}
+},
+{
+"key": "f009",
+"type": "text",
+"label": "Paragraph",
+"section": "When End User IT Support Can Help",
+"default": "End User Support"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "Section heading",
+"section": "When End User IT Support Can Help",
+"default": "When End User IT Support Can Help"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "Paragraph",
+"section": "When End User IT Support Can Help",
+"default": "A workplace technology issue can affect one employee or slow down a wider process. End User Support is the right starting point when the main need is assistance for the person using a work device, application or digital workflow, rather than repair of a specific computer."
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "When End User IT Support Can Help",
+"default": "A team member needs help with a workplace application."
+},
+{
+"key": "f013",
+"type": "text",
+"label": "List item",
+"section": "When End User IT Support Can Help",
+"default": "A user cannot complete a technology-enabled task."
+},
+{
+"key": "f014",
+"type": "text",
+"label": "List item",
+"section": "When End User IT Support Can Help",
+"default": "Staff need a clear way to report and describe support issues."
+},
+{
+"key": "f015",
+"type": "text",
+"label": "List item",
+"section": "When End User IT Support Can Help",
+"default": "A business wants to clarify how user enquiries are routed."
+},
+{
+"key": "f016",
+"type": "text",
+"label": "Button text",
+"section": "When End User IT Support Can Help",
+"default": "Talk to Us About End User Support <span class=\"arr\">→</span>"
+},
+{
+"key": "f017",
+"type": "text",
+"label": "Paragraph",
+"section": "A support request should be easy to understand",
+"default": "Before you get in touch"
+},
+{
+"key": "f018",
+"type": "text",
+"label": "Section heading",
+"section": "A support request should be easy to understand",
+"default": "A support request should be easy to understand"
+},
+{
+"key": "f019",
+"type": "text",
+"label": "Paragraph",
+"section": "A support request should be easy to understand",
+"default": "When contacting the team, identify the affected user or role, the task they were completing, the application or device involved and the message or result they received. Do not send passwords or sensitive information. If the issue affects several staff, say how many people are impacted and whether a shared process is blocked."
+},
+{
+"key": "f020",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "The process"
+},
+{
+"key": "f021",
+"type": "text",
+"label": "Section heading",
+"section": "How an End User Support enquiry works",
+"default": "How an End User Support enquiry works"
+},
+{
+"key": "f022",
+"type": "text",
+"label": "Sub-heading",
+"section": "How an End User Support enquiry works",
+"default": "Describe the user need."
+},
+{
+"key": "f023",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "Explain what the person is trying to do and what is preventing it."
+},
+{
+"key": "f024",
+"type": "text",
+"label": "Sub-heading",
+"section": "How an End User Support enquiry works",
+"default": "Add relevant context."
+},
+{
+"key": "f025",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "Include the device or application and who else is affected."
+},
+{
+"key": "f026",
+"type": "text",
+"label": "Sub-heading",
+"section": "How an End User Support enquiry works",
+"default": "Confirm the support route."
+},
+{
+"key": "f027",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "IzuTrix clarifies the appropriate next step and any information required."
+},
+{
+"key": "f028",
+"type": "text",
+"label": "Sub-heading",
+"section": "How an End User Support enquiry works",
+"default": "Complete agreed assistance."
+},
+{
+"key": "f029",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "The work proceeds within the confirmed service scope."
+},
+{
+"key": "f030",
+"type": "text",
+"label": "Sub-heading",
+"section": "How an End User Support enquiry works",
+"default": "Share the outcome."
+},
+{
+"key": "f031",
+"type": "text",
+"label": "Paragraph",
+"section": "How an End User Support enquiry works",
+"default": "The user or organisation receives an update on what was addressed and any follow-up."
+},
+{
+"key": "f032",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support vs Desktop Support",
+"default": "Choosing the right service"
+},
+{
+"key": "f033",
+"type": "text",
+"label": "Section heading",
+"section": "End User Support vs Desktop Support",
+"default": "End User Support vs Desktop Support"
+},
+{
+"key": "f034",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support vs Desktop Support",
+"default": "Choose End User Support when the need centres on helping your staff use workplace technology. Choose Desktop Support when you want an IzuTrix technician working at your premises for an agreed period, from one week to a year."
+},
+{
+"key": "f035",
+"type": "text",
+"label": "Short text",
+"section": "End User Support vs Desktop Support",
+"default": "This page"
+},
+{
+"key": "f036",
+"type": "text",
+"label": "Bold text",
+"section": "End User Support vs Desktop Support",
+"default": "End User Support"
+},
+{
+"key": "f037",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support vs Desktop Support",
+"default": "Helping your staff use workplace technology."
+},
+{
+"key": "f038",
+"type": "text",
+"label": "Short text",
+"section": "End User Support vs Desktop Support",
+"default": "You are here"
+},
+{
+"key": "f039",
+"type": "text",
+"label": "Short text",
+"section": "End User Support vs Desktop Support",
+"default": "Related service"
+},
+{
+"key": "f040",
+"type": "text",
+"label": "Bold text",
+"section": "End User Support vs Desktop Support",
+"default": "Desktop Support"
+},
+{
+"key": "f041",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support vs Desktop Support",
+"default": "A technician on site for an agreed contract period."
+},
+{
+"key": "f042",
+"type": "text",
+"label": "Short text",
+"section": "End User Support vs Desktop Support",
+"default": "Go to Desktop Support"
+},
+{
+"key": "f043",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support FAQs",
+"default": "Questions"
+},
+{
+"key": "f044",
+"type": "text",
+"label": "Section heading",
+"section": "End User Support FAQs",
+"default": "End User Support FAQs"
+},
+{
+"key": "f045",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support FAQs",
+"default": "Common questions about End User Support. For general questions, see the <a href=\"/faq/\">FAQ page</a>."
+},
+{
+"key": "f046",
+"type": "text",
+"label": "Text",
+"section": "End User Support FAQs",
+"default": "What information should a user provide?"
+},
+{
+"key": "f047",
+"type": "text",
+"label": "Paragraph",
+"section": "End User Support FAQs",
+"default": "Describe the task, the device or application involved and what happened. Include any non-sensitive error text. Never provide passwords."
+},
+{
+"key": "f048",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "Related services"
+},
+{
+"key": "f049",
+"type": "text",
+"label": "Section heading",
+"section": "Related Services",
+"default": "Related Services"
+},
+{
+"key": "f050",
+"type": "text",
+"label": "Paragraph",
+"section": "Related Services",
+"default": "For computer and workstation issues, explore Desktop Support. For workflow automation, explore AI Business Automation. For the full service range, visit Business IT Services."
+},
+{
+"key": "f051",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">IT and User Support</span><b>Desktop Support</b><span class=\"tlink\">See how Desktop Support works</span>"
+},
+{
+"key": "f052",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">Digital and Workflow Services</span><b>AI Business Automation</b><span class=\"tlink\">Explore AI Business Automation</span>"
+},
+{
+"key": "f053",
+"type": "text",
+"label": "Link / button text",
+"section": "Related Services",
+"default": "<span class=\"no\">All services</span><b>Business IT Services</b><span class=\"tlink\">Browse all services</span>"
+},
+{
+"key": "f054",
+"type": "text",
+"label": "Paragraph",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "Get in touch"
+},
+{
+"key": "f055",
+"type": "text",
+"label": "Section heading",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "Give your team a clear way to explain a technology issue."
+},
+{
+"key": "f056",
+"type": "text",
+"label": "Paragraph",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "Describe the user need and the technology involved, and we will direct your enquiry to the right support."
+},
+{
+"key": "f057",
+"type": "text",
+"label": "Button text",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "Send My End User Support Enquiry <span class=\"arr\">→</span>"
+},
+{
+"key": "f058",
+"type": "text",
+"label": "List item",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "<a href=\"mailto:{email}\">{email}</a>"
+},
+{
+"key": "f059",
+"type": "text",
+"label": "List item",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "<a href=\"tel:+33277076299\">+33 2 77 07 62 99</a>"
+},
+{
+"key": "f060",
+"type": "text",
+"label": "List item",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "<span>{address}</span>"
+},
+{
+"key": "f061",
+"type": "image",
+"label": "Photo",
+"section": "Give your team a clear way to explain a technology issue.",
+"default": "<img alt=\"\" decoding=\"async\" height=\"546\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 40px), 730px\" src=\"{T}/assets/img/photos/hero-team-768.webp\" srcset=\"{T}/assets/img/photos/hero-team-320.webp 320w, {T}/assets/img/photos/hero-team-400.webp 400w, {T}/assets/img/photos/hero-team-480.webp 480w, {T}/assets/img/photos/hero-team-560.webp 560w, {T}/assets/img/photos/hero-team-640.webp 640w, {T}/assets/img/photos/hero-team-768.webp 768w, {T}/assets/img/photos/hero-team-960.webp 960w, {T}/assets/img/photos/hero-team-1200.webp 1200w, {T}/assets/img/photos/hero-team-1440.webp 1440w, {T}/assets/img/photos/hero-team.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 40px), 730px",
+"loading": "lazy"
+}
+}
+]

@@ -1,0 +1,86 @@
+[
+{
+"key": "f001",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Photo credits",
+"default": "Photo credits"
+},
+{
+"key": "f002",
+"type": "text",
+"label": "Paragraph",
+"section": "Photo credits",
+"default": "Some photos on this website are used under open licences from Wikimedia Commons. They are shown resized and cropped. Other images belong to IzuTrix."
+},
+{
+"key": "f003",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Computer repair in progress</b><span>Vintechcomputerservices · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Computer_repair_in_progress.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f004",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Datacenter Server Racks (22370909788)</b><span>Carl Lender from Sunrise, USA · <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"noopener\" target=\"_blank\">CC BY 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f005",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Help Desk</b><span>Fanti Salms · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Help_Desk.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f006",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Laptop Repair Service Center at Volta PC Upgrade &amp; Repair</b><span>Volta PC Upgrade &amp;amp; Repair · <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"noopener\" target=\"_blank\">CC BY 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_Repair_Service_Center_at_Volta_PC_Upgrade_%26_Repair.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f007",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Network cables and switch</b><span>ProjectManhattan · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 3.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f008",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Network switches</b><span>ShakataGaNai · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 3.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Network_switches.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f009",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Racks Amravati Data Center</b><span>PiDatacenters · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f010",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Rear of rack at NERSC data center - closeup</b><span>Derrick Coetzee from Berkeley, CA, USA · <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"noopener\" target=\"_blank\">CC0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f011",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Recyclers with old computers São Paulo March 2012</b><span>Victorgrigas · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"noopener\" target=\"_blank\">CC BY-SA 3.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Recyclers_with_old_computers_S%C3%A3o_Paulo_March_2012.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+},
+{
+"key": "f012",
+"type": "text",
+"label": "List item",
+"section": "Section",
+"default": "<b>Technician with laptop working on server rack at NERSC</b><span>Derrick Coetzee from Berkeley, CA, USA · <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"noopener\" target=\"_blank\">CC0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg\" rel=\"noopener\" target=\"_blank\">Source</a></span>"
+}
+]
